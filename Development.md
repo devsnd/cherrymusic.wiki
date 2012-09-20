@@ -1,5 +1,5 @@
 Information, resources and conventions concerning cherrymusic development
-
+'[[_TOC_]]
 # Github RSS Feeds #
 
 ## Personal news ##
