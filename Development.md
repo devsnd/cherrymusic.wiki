@@ -26,9 +26,3 @@ Since cherrymusic is a public repository, there's no need for authentication.
 ## Wiki
 
 Changes: [https://github.com/devsnd/cherrymusic/wiki.atom](https://github.com/devsnd/cherrymusic/wiki.atom)
-
-## User public activity
-
-It's also possible to stalk users and get a feed of their public activity:
-
-    https://github.com/$USER.atom
