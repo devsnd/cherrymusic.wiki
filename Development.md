@@ -1,6 +1,50 @@
 Information, resources and conventions concerning cherrymusic development
 
+# Release #
+
+Here's the recommended way to create a new release.
+
+0. **Make sure `devel` is up to date**
+
+        $ git checkout devel
+        $ git pull
+
+1. **Merge `devel` into `master`**
+
+    The latest `master` commit should be in the history of `devel`, 
+    so this should be possible as a fast-forward merge. However, to preserve
+    history correctly, it's better to have an explicit merge commit:
+
+        $ git checkout master
+        $ git merge --no-ff devel
+
+2. **Bump the version**
+
+    Decide on the new version number. Update CHANGES accordingly with that number and the current date.
+
+        $ vim CHANGES
+
+3. **Create the release commit**
+
+        $ git commit -m "version X.Y.Z"
+
+4. **Tag the release commit**
+
+        $ git tag -a -m "vX.Y.Z"
+
+5. **Merge the release back into `devel`**
+
+        $ git checkout devel
+        $ git merge master
+
+6. **Push everything to origin**
+
+        $ git checkout master
+        $ git push --tags 
+
+
 # Github RSS Feeds #
+Useful news feeds to keep up to date
 
 ## Personal news ##
 
