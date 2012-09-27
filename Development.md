@@ -20,9 +20,10 @@ Here's the recommended way to create a new release.
 
 2. **Bump the version**
 
-    Decide on the new version number. Update CHANGES accordingly with that number and the current date.
+    Decide on the new version number. Update `CHANGES` and the `cherrymusicserver` module accordingly.
 
         $ vim CHANGES
+        $ vim cherrymusicserver/__init__.py
 
 3. **Create the release commit**
 
