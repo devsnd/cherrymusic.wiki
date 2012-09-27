@@ -20,7 +20,8 @@ Here's the recommended way to create a new release.
 
 2. **Bump the version**
 
-    Decide on the new version number. Update `CHANGES` and the `cherrymusicserver` module accordingly.
+    Decide on the [new version number](http://semver.org/). Update `CHANGES` 
+    and the `cherrymusicserver` module accordingly.
 
         $ vim CHANGES
         $ vim cherrymusicserver/__init__.py
