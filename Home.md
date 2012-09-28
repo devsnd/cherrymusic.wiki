@@ -1,1 +1,3 @@
 Welcome to the cherrymusic wiki!
+
+All there is to see is at the [Develepement Section](https://github.com/devsnd/cherrymusic/wiki/Development) right now.
