@@ -72,3 +72,7 @@ Since cherrymusic is a public repository, there's no need for authentication.
 ## Wiki
 
 Changes: [https://github.com/devsnd/cherrymusic/wiki.atom](https://github.com/devsnd/cherrymusic/wiki.atom)
+
+# API #
+
+[designing RESTful web services](https://speakerdeck.com/u/dzuelke/p/designing-http-interfaces-and-restful-web-services-sflivesanfrancisco2012-2012-09-27)
