@@ -1,5 +1,7 @@
 Information, resources and conventions concerning cherrymusic development
 
+[![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=master)](https://travis-ci.org/devsnd/cherrymusic) master   
+[![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=devel)](https://travis-ci.org/devsnd/cherrymusic) devel
 # Release #
 
 Here's the recommended way to create a new release.
