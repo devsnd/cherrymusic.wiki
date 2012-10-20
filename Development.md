@@ -2,8 +2,13 @@ Information, resources and conventions concerning cherrymusic development
 
 [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=master)](https://travis-ci.org/devsnd/cherrymusic) master   
 [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=devel)](https://travis-ci.org/devsnd/cherrymusic) devel
-# Release #
 
+# Continuous Integration #
+[travis-ci] (http://about.travis-ci.org/docs/) tests certain branches after commits to github. `.travis.yml` contains the relevant configuration.  
+*travis* provides [browser plugins](http://about.travis-ci.org/docs/user/browser-extensions/) to display project build status while browsing github. (for firefox, chrome and opera, currently.)
+
+
+# Release #
 Here's the recommended way to create a new release.
 
 0. **Make sure `devel` is up to date**
