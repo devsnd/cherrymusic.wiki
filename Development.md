@@ -84,3 +84,10 @@ Changes: [https://github.com/devsnd/cherrymusic/wiki.atom](https://github.com/de
 # API #
 
 [designing RESTful web services](https://speakerdeck.com/u/dzuelke/p/designing-http-interfaces-and-restful-web-services-sflivesanfrancisco2012-2012-09-27)
+
+# links about working with git #
+just some ideas...
+- [branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+- [workflow](http://reinh.com/blog/2009/03/02/a-git-workflow-for-agile-teams.html)
+- [commit messages](http://nvie.com/posts/a-successful-git-branching-model/)
+- [how git works](http://eagain.net/articles/git-for-computer-scientists/)
