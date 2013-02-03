@@ -89,5 +89,5 @@ Changes: [https://github.com/devsnd/cherrymusic/wiki.atom](https://github.com/de
 just some ideas...
 - [branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [workflow](http://reinh.com/blog/2009/03/02/a-git-workflow-for-agile-teams.html)
-- [commit messages](http://nvie.com/posts/a-successful-git-branching-model/)
+- [commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 - [how git works](http://eagain.net/articles/git-for-computer-scientists/)
