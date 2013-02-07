@@ -82,7 +82,7 @@ And because of that, they are **ordered**. That's very important! Because music 
 
 ### names
 
-Because lists are special to people, they get a *name* to remember them by and to describe their content. It's a bit like having a tag `my selection #1` on each of the songs, only better.
+Because lists are special to people, they get a *name* to remember them by and to describe their content. It's like having a tag `my selection #1` on each of the songs, only better.
 
 * `my selection #1`:
     1. `[♫ ♫ ♫]`
@@ -116,10 +116,73 @@ Examples:
     3. ...
 
 
+### conclusion
 
-Comparison
-----------
+Tags are a very good way of explicitly grouping pieces of music and establishing an order at the same time. It's the centralised, top-down form of organising music.
 
-  To be continued...
-  ------------------
 
+
+Comparison: Tags vs. Lists
+--------------------------
+
+The essential difference between tags and lists is that **lists define song order, while tags don't**. If it weren't for that, they would be the same thing: a way to create subsets of a whole music collection. Tags and lists would just be different ways to express the same functionality.
+
+You could also say that with the added benefit of order, **lists are an extension of tagging**. Adding order may not seem like a big difference, but it is: it changes what each concept can best be used for.
+
+Like we mentioned before, music is played sequentially. Since they define that sequence, **lists are ready-made for playing**. You can just feed them to the player without any further ado. Tags, on the other hand, while also forming groups of songs, do not define their order; additional information or assumptions are needed before they can be played.
+
+This downside is offset by a big advantage: **tags can be combined** with each other to modify the resulting set of songs. Basically, all set operations are possible: union (OR), intersection (AND), complement (NOT) and all combinations of these. This doesn't work very well with lists. When you combine lists that way, the order of the combination is generally not defined; and when order is lost, lists stop being lists.
+
+As a result, lists are great to store preselected, er, playlists; like *albums*. Especially when combined with namespaces, **lists are great for browsing**. They are also useful as temporary constructs to show the groups created by tags. Even though these groups are unordered, we can't display *unorder* very well. It wouldn't make much sense, either.
+
+Because they are so readily combined, **tags are great for search**: they are a wonderful tool to find music to build lists from.
+
+
+Bringing it all together
+------------------------
+
+Now let's try to use these insights to bring order into a music collection. We're going to need *lists*, *tags* and *namespaces* to do that.
+
+We start out with a number of songs (tracks, pieces) in an unordered heap; picture it as a randomly ordered list:
+
+* `[♫ ♫ ♫]`
+* `[♬ ♩]`
+* `[♩ ♬]`
+* `[♫ ♩ ♩]`
+
+All of these songs have a number of tags attached to them, which have word-like types.
+
+
+### Tag Grouping
+
+One basic thing we can do is make groups by tags. All songs that share a tag get put in a common group. We could sort them alphabetically, or by size, or define a certain order; doesn't matter right now. What matters is that we put each group in a namespace called after the content of the common tag.
+
+Now, if we need to introduce some more order, we can sort these group into supergroups that get formed by the tagtypes, which we also make into namespaces. But we don't have to. Now we get:
+
+| tag types | tag content | songs |
+|-----------|-------------|-------|
+|artist     |||
+|| abba     ||
+|||`[♫ ♫ ♫]`|
+|||`[♬ ♩]`|
+|||`[♫ ♩ ♩]`|
+|||`[♩ ♬]`|
+|| : ||
+|| zappa    ||
+|||`[♬ ♩]`|
+|||`[♫ ♩ ♩]`|
+|||`[♩ ♬]`|
+| genre |||
+|| polka ||
+| : | : | : |
+
+When displayed, these namespace-groups can initally be folded. And: We can keep doing this recursively! Inside one tag group, we can group by other tags or tag types we haven't used yet. We could impose limits for how many items have to be there before we start or stop grouping. We can also define which types to prefer or when not to group.
+
+
+### Lists
+
+
+
+### Search
+
+Search works by providing terms which the tag contents must match. Results are limited to songs that contain a matching tag. It's possible to narrow this down to selected tag types and also to exclude certain types. 
