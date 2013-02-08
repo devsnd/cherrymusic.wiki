@@ -120,7 +120,7 @@ Because they are so readily combined, **tags are great for search**: they are a 
 
 # Namespaces #
 
-Therefore, **people are namespaces**: protected areas within which the same name always refers to the same thing.
+We said that list names are unique, but that people can re-use the names other people gave to their lists. Therefore, **people are namespaces**: protected areas within which the same name always refers to the same thing.
 
 Namespaces are a good idea in general, because the number of lists might get so big that showing them all at once would be too confusing. 
 
@@ -166,6 +166,10 @@ Now, if we need to introduce some more order, we can sort these group into super
 When displayed, these namespace-groups can initally be folded. And: We can keep doing this recursively! Inside one tag group, we can group by other tags or tag types we haven't used yet. We could impose limits for how many items have to be there before we start or stop grouping. We can also define which types to prefer or when not to group.
 
 
+### Namespaces
+
+
+
 ### Lists
 
 
@@ -173,3 +177,4 @@ When displayed, these namespace-groups can initally be folded. And: We can keep 
 ### Search
 
 Search works by providing terms which the tag contents must match. Results are limited to songs that contain a matching tag. It's possible to narrow this down to selected tag types and also to exclude certain types. 
+
