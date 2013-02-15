@@ -44,7 +44,7 @@ This makes tags *meaningful*, and a big part of that meaning is which songs they
 
 ### types
 
-However, there's more to this "meaning": If we only use the tags' content to determine relationships, some of their meaning gets lost; we need a way to express the difference between `Lady Gaga` and `Lady Madonna`.
+However, there's more to this "meaning". You can see that by realizing that, if we only use the tags' content to determine relationships, some of their meaning gets lost. In short, there is a difference between `Lady Gaga` and `Lady Madonna`, and we need a way to express it.
 
 So, we **add semantic identifiers** to these tags and call them their *types*: 
 `artist: Lady Gaga`, `title: Lady Madonna`.
