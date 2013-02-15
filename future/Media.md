@@ -106,7 +106,7 @@ Like we mentioned before, music is played sequentially. Since they define that s
 
 This downside is offset by a big advantage: **tags can be combined** with each other to modify the resulting set of songs. Basically, all set operations are possible: union (OR), intersection (AND), complement (NOT) and all combinations of these. This doesn't work very well with lists. When you combine lists that way, the order of the combination is generally not defined; and when order is lost, lists stop being lists.
 
-As a result, lists are great to store preselected, er, playlists; like *albums*. Especially when combined with namespaces, **lists are great for browsing**. They are also useful as temporary constructs to show the groups created by tags. Even though these groups are unordered, we can't display *unorder* very well. It wouldn't make much sense, either.
+As a result, lists are great to store preselected, er, playlists; like *albums*. Especially when combined with namespaces, **lists are great for browsing**. They are also useful as temporary constructs to show the groups created by tags. Even though these groups are unordered, we can't display *unorder* very well. In consequence, there's an implicit deman for order whenever we want to show sets of tracks to people. To be able to do that, we can also use lists.
 
 Because they are so readily combined, **tags are great for search**: they are a wonderful tool to find music to build lists from.
 
@@ -115,7 +115,7 @@ Because they are so readily combined, **tags are great for search**: they are a 
 
 # Namespaces #
 
-We said that list names are unique, but that people can re-use the names other people gave to their lists. Therefore, **people are namespaces**: protected areas within which the same name always refers to the same thing.
+Another tool to introduce order is by creating hierarchies. We've encountered them already: We said that list names are unique, but that people can re-use the names other people gave to their lists. Therefore, **people are namespaces**: protected areas within which the same name always refers to the same thing.
 
 Namespaces are a good idea in general, because the number of lists might get so big that showing them all at once would be too confusing. 
 
