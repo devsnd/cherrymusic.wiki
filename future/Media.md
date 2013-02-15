@@ -79,7 +79,7 @@ Why is that good? It's good because music is played sequentially, which implies 
 
 ### names
 
-Because lists are special to people, they get a *name* to remember them by and to describe their content. It's like having a tag `my selection #1` on each of the songs, only better.
+It's easy to see that this makes lists special to people. Therefore, lists get a *name* to be remembered by and to describe their content. It's like having a tag `my selection #1` on each of the songs, only better.
 
 * `my selection #1`:
     1. `[♫ ♫ ♫]`
