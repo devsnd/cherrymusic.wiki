@@ -20,14 +20,13 @@ Here's our music: `[♫ ♫ ♫]`.
 
 Well, no. But it's pretty important if we want to do stuff with music: find it, pick it out, talk about it, sort it... Whatever it is, it would be hard if you always had to whistle melodies to do it, especially if you're me. All the music would be pretty useless!
 
-We need a way to add more information -- which we'll call *meta information*, because it's not music itself, but about the music.
-
+What we do in real life is to associate information with the music: information that can mostly be expressed through language, because that's how can communicate it to other people.
 
 
 
 # Tags #
 
-So that's exactly what we do: we **associate information with music**, more specifically: atomic lumps of data. Could be words, could be numbers -- we'll mostly stick with words here, because they're more readable. 
+So that's what we'll mimic in the program. We **associate information with music**, more specifically, atomic lumps of text, interpreted as groups of words:
 
 `[♫ ♫ ♫]` --> `subterranean homesick blues` `bob dylan` `folk` `acoustic` `1965` `workout`
 
@@ -66,16 +65,12 @@ Tags are a very good way of sneakily grouping pieces of music. Just add some loc
 
 # Lists #
 
-Tags are handy and they really shine when they're used for fairly broad categories. But categories can also be narrow. What if you feel like putting a couple of songs together that are unrelated otherwise? Are you gonna add a tag to each of them: `my selection #1`?
-
-This is the other way to organize music: making *lists*.
+So, tags are good for creating sets of music. But we can do even better: we can introduce order into these sets, making it clear which track to start with, and which specific track should follow another. This is the *list* principle.
 
 
 ### goodness
 
-While tagging lets us create sets of songs by their associated properties, lists get created by **explicitly enumerating songs**. (Here's a shout-out to set theory.)
-
-And because of that, they are **ordered**. That's very important! Because music is played sequentially, people want to be the deciders over what gets played first.
+Why is that good? It's good because music is played sequentially, which implies and necessitates order; also, people want to be the deciders over what gets played first.
 
 1. `[♫ ♫ ♫]`
 2. `[♬ ♩]`
