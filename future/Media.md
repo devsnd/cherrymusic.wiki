@@ -35,7 +35,7 @@ So here we have information in the form of word groups sticking to our piece of 
 
 ### goodness
 
-Tags are good, because each of them is a handle by which we can grab our music. But they're even better, because they **define relationships** in the set of *All Music*: pieces of music which share a common tag belong together. It's a handle that can grab many songs at once.
+Tags are good, because each of them is a handle by which we can grab our music. They **define relationships** in the set of *All Music*: pieces of music which share a common tag belong together. It's a handle that can grab many songs at once.
 
 Why? Because tags aren't random; they're *meaningful*. A big part of that meaning, incidentally, is which songs they connect. Cool, huh?
 
