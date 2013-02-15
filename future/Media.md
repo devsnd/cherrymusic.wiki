@@ -115,7 +115,7 @@ Because they are so readily combined, **tags are great for search**: they are a 
 
 # Namespaces #
 
-Another tool to introduce order is by creating hierarchies. We've encountered them already: We said that list names are unique, but that people can re-use the names other people gave to their lists. Therefore, **people are namespaces**: protected areas within which the same name always refers to the same thing.
+Another tool to introduce order is by creating hierarchies. We've encountered them already: We said that list names are unique, but that people can re-use the names other people gave to their lists. Therefore, **people are namespaces**: protected areas within which the same name always refers to the same thing. That's a hierarchy right there.
 
 Namespaces are a good idea in general, because the number of lists might get so big that showing them all at once would be too confusing. 
 
