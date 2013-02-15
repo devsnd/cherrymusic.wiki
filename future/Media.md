@@ -91,7 +91,7 @@ It's easy to see that this makes lists special to people. Therefore, lists get a
 
 ### conclusion
 
-Tags are a very good way of explicitly grouping pieces of music and establishing an order at the same time. It's the centralised, top-down form of organising music.
+Lists are a very good way of explicitly grouping pieces of music and establishing an order at the same time. It's the centralised, top-down form of organising music.
 
 
 
