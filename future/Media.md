@@ -70,7 +70,7 @@ So, tags are good for creating sets of music. But we can do even better: we can 
 
 ### goodness
 
-Why is that good? It's good because music is played sequentially, which implies and necessitates order; also, people want to be the deciders over what gets played first.
+Why is that good? It's good because music is played sequentially, which implies and necessitates order. Of course, we could just dictate an order; but often, people want to decide what gets played first, so there should be an explicit way to allow that.
 
 1. `[♫ ♫ ♫]`
 2. `[♬ ♩]`
