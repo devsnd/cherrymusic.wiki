@@ -102,7 +102,7 @@ The essential difference between tags and lists is that **lists define song orde
 
 You could also say that with the added benefit of order, **lists are tags that also define order**. Adding order may not seem like a big difference, but it is: it changes what each concept can best be used for.
 
-Like we mentioned before, music is played sequentially. Since they define that sequence, **lists are ready-made for playing**. You can just feed them to the player without any further ado. Tags, on the other hand, while also forming groups of songs, do not define their order; additional information or assumptions are needed before they can be played.
+Like we mentioned before, music is played sequentially. Since they define that sequence, **lists are ready-made for playing**. You can just feed them to the player without any further ado. Tags, on the other hand, while also forming groups of songs, do not define their order; additional information or assumptions are needed to introduce an order before they can be played.
 
 This downside is offset by a big advantage: **tags can be combined** with each other to modify the resulting set of songs. Basically, all set operations are possible: union (OR), intersection (AND), complement (NOT) and all combinations of these. This doesn't work very well with lists. When you combine lists that way, the order of the combination is generally not defined; and when order is lost, lists stop being lists.
 
