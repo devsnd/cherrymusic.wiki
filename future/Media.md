@@ -93,26 +93,6 @@ It's easy to see that this makes lists special to people. Therefore, lists get a
 
 Lists are a very good way of explicitly grouping pieces of music and establishing an order at the same time. It's the centralised, top-down form of organising music.
 
-
-
-
-# Comparison: Tags vs. Lists #
-
-The essential difference between tags and lists is that **lists define song order, while tags don't**. If it weren't for that, they would be the same thing: a way to create subsets of a whole music collection. Tags and lists would just be different ways to express the same functionality.
-
-You could also say that with the added benefit of order, **lists are tags that also define order**. Adding order may not seem like a big difference, but it is: it changes what each concept can best be used for.
-
-Like we mentioned before, music is played sequentially. Since they define that sequence, **lists are ready-made for playing**. You can just feed them to the player without any further ado. Tags, on the other hand, while also forming groups of songs, do not define their order; additional information or assumptions are needed to introduce an order before they can be played.
-
-This downside is offset by a big advantage: **tags can be combined** with each other to modify the resulting set of songs. Basically, all set operations are possible: union (OR), intersection (AND), complement (NOT) and all combinations of these. This doesn't work very well with lists. When you combine lists that way, the order of the combination is generally not defined; and when order is lost, lists stop being lists.
-
-As a result, lists are great to store preselected, er, playlists; like *albums*. Especially when combined with namespaces, **lists are great for browsing**. They are also useful as temporary constructs to show the groups created by tags. Even though these groups are unordered, we can't display *unorder* very well. In consequence, there's an implicit deman for order whenever we want to show sets of tracks to people. To be able to do that, we can also use lists.
-
-Because they are so readily combined, **tags are great for search**: they are a wonderful tool to find music to build lists from.
-
-
-
-
 # Namespaces #
 
 Another tool to introduce order is by creating hierarchies. We've encountered them already: We said that list names are unique, but that people can re-use the names other people gave to their lists. Therefore, **people are namespaces**: protected areas within which the same name always refers to the same thing. That's a hierarchy right there.
@@ -135,6 +115,22 @@ Examples:
     1. `[♫ ♩ ♩]`
     2. `[♩ ♬]`
     3. ...
+
+
+
+# Comparison: Tags vs. Lists #
+
+The essential difference between tags and lists is that **lists define song order, while tags don't**. If it weren't for that, they would be the same thing: a way to create subsets of a whole music collection. Tags and lists would just be different ways to express the same functionality.
+
+You could also say that with the added benefit of order, **lists are tags that also define order**. Adding order may not seem like a big difference, but it is: it changes what each concept can best be used for.
+
+Like we mentioned before, music is played sequentially. Since they define that sequence, **lists are ready-made for playing**. You can just feed them to the player without any further ado. Tags, on the other hand, while also forming groups of songs, do not define their order; additional information or assumptions are needed to introduce an order before they can be played.
+
+This downside is offset by a big advantage: **tags can be combined** with each other to modify the resulting set of songs. Basically, all set operations are possible: union (OR), intersection (AND), complement (NOT) and all combinations of these. This doesn't work very well with lists. When you combine lists that way, the order of the combination is generally not defined; and when order is lost, lists stop being lists.
+
+As a result, lists are great to store preselected, er, playlists; like *albums*. Especially when combined with namespaces, **lists are great for browsing**. They are also useful as temporary constructs to show the groups created by tags. Even though these groups are unordered, we can't display *unorder* very well. In consequence, there's an implicit deman for order whenever we want to show sets of tracks to people. To be able to do that, we can also use lists.
+
+Because they are so readily combined, **tags are great for search**: they are a wonderful tool to find music to build lists from.
 
 
 
