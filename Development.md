@@ -10,47 +10,64 @@ Add `[ci skip]` to the commit message to [skip a CI build](http://about.travis-c
 
 
 # Release #
-Here's the recommended way to create a new release.
+Here's the recommended way to create a new release from the current devel branch.
 
-0. **Make sure `devel` is up to date**
+1. **Set up a virtualenv.**
 
-        $ git checkout devel
-        $ git pull
+        $ virtualenv release
+        $ source release/bin/activate
+        $ pip install cherrypy
+        $ cd release
 
-1. **Merge `devel` into `master`**
+2. **Check out the current devel/HEAD.**
 
-    The latest `master` commit should be in the history of `devel`, 
-    so this should be possible as a fast-forward merge. However, to preserve
-    history correctly, it's better to have an explicit merge commit:
+        $ git clone --branch devel git@github.com:devsnd/cherrymusic.git
+        $ cd cherrymusic
+
+3. **Test.**
+
+        $ ./runtests
+        $ python setup.py -q install
+        $ cherrymusic
+        $ firefox localhost:8080
+
+4. **Fix.**
+
+        $ # ...
+        $ git commit ...
+        $ git push
+
+5. **Bump the version.**
+    - `cherrymusicserver/__init__.py`
+    - `CHANGES`
+    - `README.md`
+
+6. **Create the release commit.**
+
+        $ git status    # only the files above should have changed
+        $ git diff      # if you wanna doublecheck
+        $ git commit --all -m "version X.Y.Z"
+
+7. **Push the release commit**
+
+        $ git push
+
+    (If upstream has changes, revert them.)
+
+8. **Tag the release commit.**
+
+        $ git tag -a -m "X.Y.Z"
+
+9. **Bring master up to date.**
 
         $ git checkout master
-        $ git merge --no-ff devel
+        $ git merge --ff-only "X.Y.Z"
 
-2. **Bump the version**
+    This should work as a commit-less fast forward merge, since master should be in the history of the tag.
 
-    Decide on the [new version number](http://semver.org/). Update `CHANGES` 
-    and the `cherrymusicserver` module accordingly.
+10. **Push.**
 
-        $ vim CHANGES
-        $ vim cherrymusicserver/__init__.py
-
-3. **Create the release commit**
-
-        $ git commit -m "version X.Y.Z"
-
-4. **Tag the release commit**
-
-        $ git tag -a -m "vX.Y.Z"
-
-5. **Merge the release back into `devel`**
-
-        $ git checkout devel
-        $ git merge master
-
-6. **Push everything to origin**
-
-        $ git checkout master
-        $ git push --tags 
+        $ git push --tags
 
 
 # Github RSS Feeds #
