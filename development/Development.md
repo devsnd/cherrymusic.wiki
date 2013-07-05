@@ -56,7 +56,7 @@ Here's the recommended way to create a new release from the current devel branch
 
 8. **Tag the release commit.**
 
-        $ git tag -a -m "X.Y.Z"
+        $ git tag -a "X.Y.Z" [-m <MESSAGE>]
 
 9. **Bring master up to date.**
 
