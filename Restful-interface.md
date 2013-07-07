@@ -1,6 +1,8 @@
 /api/v1
 =======
 
+THIS INTERFACE IS NOT YET AVAILABLE!
+
 url definitions:
 ----------------
 
