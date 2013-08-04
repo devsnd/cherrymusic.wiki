@@ -1,5 +1,6 @@
 Welcome to the cherrymusic wiki!
 
-All there is to see is at the [Development Section](https://github.com/devsnd/cherrymusic/wiki/Development) right now.
+We need your help!
+Please collect all your knowledge fpr the new [[Setup Guide]]
 
-[[RESTful Interface definition (in developement)|RESTful-Interface]]
+Furthermore there's the [[Development Section | Development]], which is kind of sparse as of now.
