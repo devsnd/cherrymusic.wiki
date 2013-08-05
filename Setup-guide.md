@@ -122,7 +122,7 @@ Probably, the most modular and flexible way of populating CherryMusic's music di
 
 ## Systemd service file
 
-CherryMusic does not come with a daemon yet, but [[#Installation|both CherryMusic AUR packages]] provide a systemd service file.
+CherryMusic does not come with a daemon yet, but both CherryMusic _AUR_ packages, [stable](https://aur.archlinux.org/packages/cherrymusic/) and [devel](https://aur.archlinux.org/packages/cherrymusic-devel-git/), provide a _systemd service file_ that can be used on any _systemd_ operating system.
 If you want CherryMusic to run as a system service and to automatically start on boot, simply do:
 
 **Note:** Replace "USER" with the user that should run CherryMusic (do not use root!).
@@ -181,4 +181,4 @@ An active flash blocker can interfere with the web frontend. If you have trouble
 
 # Other Sources
 
-[CherryMusic page at the Arch Linux Wiki](https://wiki.archlinux.org/index.php/CherryMusic)
+https://wiki.archlinux.org/index.php/CherryMusic
