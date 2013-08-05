@@ -74,8 +74,8 @@ Start CherryMusic for the initial setup:
 
 `$ cherrymusic`
 
-On first startup CherryMusic will create its data and configuration files in {{ic|~/.local/share/cherrymusic/}} and {{ic|~/.config/cherrymusic/}}, print a note to ''stdout'' and exit.
-Now, edit the configuration file in {{ic|~/.config/cherrymusic/cherrymusic.conf}}and change the following lines to match your setup:
+On first startup CherryMusic will create its data and configuration files in `~/.local/share/cherrymusic/` and `~/.config/cherrymusic/`, print a note to _stdout_ and exit.
+Now, edit the configuration file in `~/.config/cherrymusic/cherrymusic.conf` and change the following lines to match your setup:
 
 **File:** _~/.config/cherrymusic/cherrymusic.conf_
 ```
@@ -163,7 +163,7 @@ Restart = always
 WantedBy = multi-user.target
 ```
 
-This file has to be placed into {{ic|/usr/lib/systemd/system/}}:
+This file has to be placed into `/usr/lib/systemd/system/`:
 
 `$ sudo cp cherrymusic@.service /usr/lib/systemd/system/cherrymusic@.service`
 
