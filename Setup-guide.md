@@ -182,4 +182,5 @@ An active flash blocker can interfere with the web frontend. If you have trouble
 # Other Sources
 
 http://fomori.org/cherrymusic/
+
 https://wiki.archlinux.org/index.php/CherryMusic
