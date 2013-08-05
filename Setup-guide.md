@@ -32,7 +32,7 @@ where "CHERRYMUSIC-DIR" is the destination directory for the download.
 
 ### Git version
 
-For a more up-to-date version with experimental features the CherryMusic development version, can be chosen. A dircect download as *.zip archive is available at the [GitHub main page for CherryMusic](https://github.com/devsnd/cherrymusic) (_Download ZIP_ button on the right side of the page). Alternatively, use _git_:
+For a more up-to-date version with experimental features the CherryMusic development version, can be chosen. A dircect download as *.zip archive is available at the [GitHub main page for CherryMusic](https://github.com/devsnd/cherrymusic) (_Download ZIP_ button on the right side of the page). Alternatively, use _Git_:
 
 `git clone --branch devel https://github.com/devsnd/cherrymusic.git CHERRYMUSIC-DIR`
 
