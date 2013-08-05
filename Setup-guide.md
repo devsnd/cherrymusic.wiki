@@ -8,27 +8,45 @@ The project is developed here, on [GitHub](https://github.com/devsnd/cherrymusic
 
 # Installation
 
-CherryMusic is available in the [[AUR]]. There are two packages, the [[#Stable version|stable release]] and the [[#Git version|development version]]. If you do not depend on a completely stable version, the development version is recommended, but needs _Git_ for installation.
+## OS specific
 
-## Stable version
+### Arch Linux
 
-The latest stable version of {{AUR|cherrymusic}} is available in the [[AUR]].
+Please see the [CherryMusic page at the Arch Linux Wiki](https://wiki.archlinux.org/index.php/CherryMusic).
 
-## Git version
+### Debian
 
-For a more up-to-date version with experimental features the CherryMusic development version, {{AUR|cherrymusic-devel-git}}, can be chosen. In order to build this version, you need _Git_.
+Soon to come! ~6arms1leg
 
-{{Note|This AUR package needs pacman > &#61; 4.1!}}
+## Generic
 
-## Dependencies
+CherryMusic is available here, on [GitHub](https://github.com/devsnd/cherrymusic). There are two branches, the stable branch _master_ and the development branch _devel_. If you do not depend on a completely stable version, the development version is recommended, as it includes all the newest features.
 
-### Required
+### Stable version
+
+The latest stable version of CherryMusic is available as direct download [here](https://github.com/devsnd/cherrymusic/releases) or via _Git_:
+
+`git clone --branch master https://github.com/devsnd/cherrymusic.git CHERRYMUSIC-DIR`
+
+where "CHERRYMUSIC-DIR" is the destination directory for the download.
+
+### Git version
+
+For a more up-to-date version with experimental features the CherryMusic development version, can be chosen. A dircect download as *.zip archive is available at the [GitHub main page for CherryMusic](https://github.com/devsnd/cherrymusic) (_Download ZIP_ button on the right side of the page). Alternatively, use _git_:
+
+`git clone --branch devel https://github.com/devsnd/cherrymusic.git CHERRYMUSIC-DIR`
+
+where "CHERRYMUSIC-DIR" is the destination directory for the download.
+
+### Dependencies
+
+#### Required
 
 Required dependencies are:
 
 _python_, _cherrypy_.
 
-### Optional
+#### Optional
 
 Optional dependencies are:
 
@@ -160,3 +178,7 @@ To finally enable and start the service, see section **Systemd service file** ab
 ## Deactivate flash blocker
 
 An active flash blocker can interfere with the web frontend. If you have trouble with things like track selection or playback, try whitelisting the server in your browser's flash blocker/plugin manager.
+
+# Other Sources
+
+[CherryMusic page at the Arch Linux Wiki](https://wiki.archlinux.org/index.php/CherryMusic)
