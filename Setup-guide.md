@@ -48,7 +48,7 @@ and open the address "localhost:8080" in your browser (e.g. with [Firefox](https
 
 This will let you configure the most important options from within the browser and you can set up the admin account.
 
-If you want CherryMusic to run as a system service and to automatically start on boot, see [[#Systemd service file|systemd service file]].
+If you want CherryMusic to run as a system service and to automatically start on boot, see section **Systemd service file** below.
 
 ## Manual setup
 
@@ -74,9 +74,9 @@ Open the address "localhost:8080" in your browser (e.g. with [Firefox](https://m
 
 After logging in, populate the search database by clicking _Update Music Library_ in the _Admin_ panel.
 
-If you want CherryMusic to run as a system service and to automatically start on boot, see [[#Systemd service file|systemd service file]].
+If you want CherryMusic to run as a system service and to automatically start on boot, see section **Systemd service file** below.
 
-There are many more options to configure, please see [[#Fine tuning|this section]].
+There are many more options to configure, please see section **Fine tuning** below.
 
 ## Fine tuning
 
@@ -121,7 +121,7 @@ To keep CherryMusic running after logout, it can be run in a [GNU Screen](https:
 
 `$ screen -d -m -S cherrymusic cherrymusic`
 
-Since CherryMusic only writes the output to the GNU Screen session, there is nothing to control from within the session. It may be more convenient to use a [[#Systemd service file|systemd service file]]. However, this may still be useful for debugging.
+Since CherryMusic only writes the output to the GNU Screen session, there is nothing to control from within the session. It may be more convenient to use a [systemd](http://freedesktop.org/wiki/Software/systemd/) service file (See section **Systemd service file** above.). However, this may still be useful for debugging.
 
 To run it in a GNU Screen session after boot, the following [systemd](http://freedesktop.org/wiki/Software/systemd/) service file can also be used:
 
@@ -153,7 +153,7 @@ and the permissions should be changed:
 
 `$ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service`
 
-To finally enable and start the service, see [[#Systemd service file|systemd service file]].
+To finally enable and start the service, see section **Systemd service file** above.
 
 # Troubleshooting
 
