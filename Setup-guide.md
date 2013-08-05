@@ -24,15 +24,13 @@ For a more up-to-date version with experimental features the CherryMusic develop
 
 Required dependencies are:
 
-{{Pkg|python}}, {{Pkg|python-cherrypy}}.
+_python_, _cherrypy_.
 
 ### Optional
 
 Optional dependencies are:
 
-{{Pkg|lame}}, {{Pkg|vorbis-tools}}, {{Pkg|flac}}, {{Pkg|faad2}}, {{Pkg|mpg123}}, {{Pkg|ffmpeg}} (For live transcoding),
-{{AUR|python3-stagger-svn}} (For ID3-Tag reading),
-{{Pkg|imagemagick}} (For automatic image resizing on displayed cover art)
+_lame_, _vorbis-tools_, _flac_, _faad2_, _mpg123_, _ffmpeg_ (For live transcoding), _stagger_ (For ID3-Tag reading), _imagemagick_ (For automatic image resizing on displayed cover art)
 
 # Configuration
 
@@ -40,11 +38,11 @@ Optional dependencies are:
 
 To just get it up and running with a basic setup, issue:
 
-  $ cherrymusic --setup --port 8080
+`$ cherrymusic --setup --port 8080`
 
 and open the address "localhost:8080" in your browser (e.g. with [[Firefox]]):
 
-  $ firefox localhost:8080
+`$ firefox localhost:8080`
 
 This will let you configure the most important options from within the browser and you can set up the admin account.
 
@@ -54,22 +52,23 @@ If you want CherryMusic to run as a system service and to automatically start on
 
 Start CherryMusic for the initial setup:
 
-  $ cherrymusic
+`$ cherrymusic`
 
 On first startup CherryMusic will create its data and configuration files in {{ic|~/.local/share/cherrymusic/}} and {{ic|~/.config/cherrymusic/}}, print a note to ''stdout'' and exit.
 Now, edit the configuration file in {{ic|~/.config/cherrymusic/cherrymusic.conf}}and change the following lines to match your setup:
 
-{{hc|~/.config/cherrymusic/cherrymusic.conf|
+**File:** _~/.config/cherrymusic/cherrymusic.conf_
+```
 [...]
-basedir &#61; /path/to/your/music
+basedir = /path/to/your/music
 [...]
-port &#61; 8080
+port = 8080
 [...]
-}}
+```
 
 Open the address "localhost:8080" in your browser (e.g. with [[Firefox]]) to create an admin account:
 
-  $ firefox localhost:8080
+`$ firefox localhost:8080`
 
 After logging in, populate the search database by clicking ''Update Music Library'' in the ''Admin'' panel.
 
@@ -81,11 +80,11 @@ There are many more options to configure, please see [[#Fine tuning|this section
 
 CherryMusic comes with well-documented manpages. see
 
-  $ man cherrymusic
+`$ man cherrymusic`
 
 or
 
-  $ man cherrymusic.conf
+`$ man cherrymusic.conf`
 
 # Tips & Tricks
 
@@ -95,9 +94,11 @@ or
 
 Probably, the most modular and flexible way of populating CherryMusic's music directory (called "basedir") is to create a dedicated directory and only symlink all paths to your music collections into that directory, e.g.:
 
-  $ mkdir ~/.local/share/cherrymusic/basedir
-  $ ln -s /path/to/musicdir1 ~/.local/share/cherrymusic/basedir/musicdir1
-  $ ln -s /path/to/musicdir2 ~/.local/share/cherrymusic/basedir/musicdir2
+`$ mkdir ~/.local/share/cherrymusic/basedir`
+
+`$ ln -s /path/to/musicdir1 ~/.local/share/cherrymusic/basedir/musicdir1`
+
+`$ ln -s /path/to/musicdir2 ~/.local/share/cherrymusic/basedir/musicdir2`
 
 ## Systemd service file
 
@@ -106,8 +107,9 @@ If you want CherryMusic to run as a system service and to automatically start on
 
 {{Note|Replace "USER" with the user that should run CherryMusic (do not use root!).}}
 
- $ sudo systemctl start cherrymusic@USER.service
- $ sudo systemctl enable cherrymusic@USER.service
+`$ sudo systemctl start cherrymusic@USER.service`
+
+`$ sudo systemctl enable cherrymusic@USER.service`
 
 Note that although the CherryMusic service is now run as the user "USER", the service calls still have to be given as root.
 
@@ -115,38 +117,39 @@ Note that although the CherryMusic service is now run as the user "USER", the se
 
 To keep CherryMusic running after logout, it can be run in a [[GNU Screen]] session.
 
-  $ screen -d -m -S cherrymusic cherrymusic
+`$ screen -d -m -S cherrymusic cherrymusic`
 
 Since CherryMusic only writes the output to the GNU Screen session, there is nothing to control from within the session. It may be more convenient to use a [[#Systemd service file|systemd service file]]. However, this may still be useful for debugging.
 
 To run it in a GNU Screen session after boot, the following [[systemd]] service file can also be used:
 
-{{hc|/usr/lib/systemd/system/cherrymusic@.service|
+**File:** _/usr/lib/systemd/system/cherrymusic@.service_
+```
 [Unit]
-Description &#61; CherryMusic server
-Requires &#61; network.target
-After &#61; network.target
+Description = CherryMusic server
+Requires = network.target
+After = network.target
 
 [Service]
-User &#61; %I
-Type &#61; simple
-ExecStart &#61; /usr/bin/screen -d -m -S cherrymusic /usr/bin/cherrymusic
-ExecStop &#61; /usr/bin/screen -X -S cherrymusic quit
-StandardOutput &#61; null
-PrivateTmp &#61; true
-Restart &#61; always
+User = %I
+Type = simple
+ExecStart = /usr/bin/screen -d -m -S cherrymusic /usr/bin/cherrymusic
+ExecStop = /usr/bin/screen -X -S cherrymusic quit
+StandardOutput = null
+PrivateTmp = true
+Restart = always
 
 [Install]
-WantedBy &#61; multi-user.target
-}}
+WantedBy = multi-user.target
+```
 
 This file has to be placed into {{ic|/usr/lib/systemd/system/}}:
 
-  $ sudo cp cherrymusic@.service /usr/lib/systemd/system/cherrymusic@.service
+`$ sudo cp cherrymusic@.service /usr/lib/systemd/system/cherrymusic@.service`
 
 and the permissions should be changed:
 
-  $ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service
+`$ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service`
 
 To finally enable and start the service, see [[#Systemd service file|systemd service file]].
 
