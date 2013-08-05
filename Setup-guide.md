@@ -4,9 +4,11 @@
 
 The project is developed here, on [GitHub](https://github.com/devsnd/cherrymusic).
 
+***
+
 # Installation
 
-CherryMusic is available in the [[AUR]]. There are two packages, the [[#Stable version|stable release]] and the [[#Git version|development version]]. If you do not depend on a completely stable version, the development version is recommended, but needs [[Git]] for installation.
+CherryMusic is available in the [[AUR]]. There are two packages, the [[#Stable version|stable release]] and the [[#Git version|development version]]. If you do not depend on a completely stable version, the development version is recommended, but needs _Git_ for installation.
 
 ## Stable version
 
@@ -14,7 +16,7 @@ The latest stable version of {{AUR|cherrymusic}} is available in the [[AUR]].
 
 ## Git version
 
-For a more up-to-date version with experimental features the CherryMusic development version, {{AUR|cherrymusic-devel-git}}, can be chosen. In order to build this version, you need {{Pkg|Git}}.
+For a more up-to-date version with experimental features the CherryMusic development version, {{AUR|cherrymusic-devel-git}}, can be chosen. In order to build this version, you need _Git_.
 
 {{Note|This AUR package needs pacman > &#61; 4.1!}}
 
@@ -40,7 +42,7 @@ To just get it up and running with a basic setup, issue:
 
 `$ cherrymusic --setup --port 8080`
 
-and open the address "localhost:8080" in your browser (e.g. with [[Firefox]]):
+and open the address "localhost:8080" in your browser (e.g. with [Firefox](https://mozilla.org/firefox)):
 
 `$ firefox localhost:8080`
 
@@ -66,11 +68,11 @@ port = 8080
 [...]
 ```
 
-Open the address "localhost:8080" in your browser (e.g. with [[Firefox]]) to create an admin account:
+Open the address "localhost:8080" in your browser (e.g. with [Firefox](https://mozilla.org/firefox)) to create an admin account:
 
 `$ firefox localhost:8080`
 
-After logging in, populate the search database by clicking ''Update Music Library'' in the ''Admin'' panel.
+After logging in, populate the search database by clicking _Update Music Library_ in the _Admin_ panel.
 
 If you want CherryMusic to run as a system service and to automatically start on boot, see [[#Systemd service file|systemd service file]].
 
@@ -84,13 +86,13 @@ CherryMusic comes with well-documented manpages. see
 
 or
 
-`$ man cherrymusic.conf`
+`$ man cherrymusic.conf`.
 
 # Tips & Tricks
 
 ## Symlinks in "basedir"
 
-{{note|This is only useful if your music is in different locations, e.g. on an internal hard drive '''and''' an external hard dirve.}}
+**Note:** This is only useful if your music is in different locations, e.g. on an internal hard drive **and** an external hard dirve.
 
 Probably, the most modular and flexible way of populating CherryMusic's music directory (called "basedir") is to create a dedicated directory and only symlink all paths to your music collections into that directory, e.g.:
 
@@ -105,7 +107,7 @@ Probably, the most modular and flexible way of populating CherryMusic's music di
 CherryMusic does not come with a daemon yet, but [[#Installation|both CherryMusic AUR packages]] provide a systemd service file.
 If you want CherryMusic to run as a system service and to automatically start on boot, simply do:
 
-{{Note|Replace "USER" with the user that should run CherryMusic (do not use root!).}}
+**Note:** Replace "USER" with the user that should run CherryMusic (do not use root!).
 
 `$ sudo systemctl start cherrymusic@USER.service`
 
@@ -115,13 +117,13 @@ Note that although the CherryMusic service is now run as the user "USER", the se
 
 ## Running in a GNU Screen session
 
-To keep CherryMusic running after logout, it can be run in a [[GNU Screen]] session.
+To keep CherryMusic running after logout, it can be run in a [GNU Screen](https://www.gnu.org/software/screen/) session.
 
 `$ screen -d -m -S cherrymusic cherrymusic`
 
 Since CherryMusic only writes the output to the GNU Screen session, there is nothing to control from within the session. It may be more convenient to use a [[#Systemd service file|systemd service file]]. However, this may still be useful for debugging.
 
-To run it in a GNU Screen session after boot, the following [[systemd]] service file can also be used:
+To run it in a GNU Screen session after boot, the following [systemd](http://freedesktop.org/wiki/Software/systemd/) service file can also be used:
 
 **File:** _/usr/lib/systemd/system/cherrymusic@.service_
 ```
