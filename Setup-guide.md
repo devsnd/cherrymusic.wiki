@@ -56,6 +56,8 @@ Required dependencies are:
 
 If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
 
+If you do not want to install the dependency "CherryPy" on your system, you can simply skip it. On the first start of CherryMusic, it will figure out that the required dependency "CherryPy" is missing and offer you to download a local copy into the CherryMusic directory, keeping your system clean.
+
 #### Optional
 
 Optional dependencies are:
@@ -63,6 +65,8 @@ Optional dependencies are:
 _lame_, _vorbis-tools_, _flac_, _faad2_, _mpg123_, _ffmpeg_ (For live transcoding), _stagger_ (For ID3-Tag reading; only with python 3), _imagemagick_ (For automatic image resizing on displayed cover art), _pyOpenSSL_ (For HTTPS support; only with python 2)
 
 If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
+
+If you do not want to install the dependency "Stagger" on your system, you can simply skip it. On the first start of CherryMusic, it will figure out that the optional dependency "Stagger" is missing and offer you to download a local copy into the CherryMusic directory, keeping your system clean.
 
 # Configuration
 
