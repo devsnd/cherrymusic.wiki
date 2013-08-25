@@ -6,6 +6,8 @@ The project is developed here, on [GitHub](https://github.com/devsnd/cherrymusic
 
 ***
 
+**AS OF NOW, THIS WIKI IS RATHER *NIX SPECIFIC. PLEASE HELP TO MAKE THIS PAGE MORE MS WINDOWS FRIENDLY AND REMOVE THIS NOTE WHEN ALL SECTIONS ARE DONE!**
+
 # Installation
 
 ## OS specific
