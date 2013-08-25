@@ -70,7 +70,7 @@ If possible, you should install those dependencies via your system's package man
 
 To just get it up and running with a basic setup, issue:
 
-`$ cherrymusic --setup --port 8080`
+`$ python cherrymusic --setup --port 8080`
 
 and open the address "localhost:8080" in your browser (e.g. with [Firefox](https://mozilla.org/firefox)):
 
@@ -84,7 +84,7 @@ If you want CherryMusic to run as a system service and to automatically start on
 
 Start CherryMusic for the initial setup:
 
-`$ cherrymusic`
+`$ python cherrymusic`
 
 On first startup CherryMusic will create its data and configuration files in `~/.local/share/cherrymusic/` and `~/.config/cherrymusic/`, print a note to _stdout_ and exit.
 Now, edit the configuration file in `~/.config/cherrymusic/cherrymusic.conf` and change the following lines to match your setup:
