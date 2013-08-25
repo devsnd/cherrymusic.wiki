@@ -1,6 +1,7 @@
-Welcome to the cherrymusic wiki!
+Welcome to the CherryMusic wiki!
 
-We need your help!
-Please bring in your knowledge for the new [[Setup Guide]]!
+### Installation and configuration
+We need your help! Please bring in your knowledge for the [[Setup Guide]]!
 
+### Developer
 Furthermore there's the [[Development Section | Development]], which is kind of sparse as of now.
