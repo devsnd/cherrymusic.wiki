@@ -11,6 +11,7 @@
 The following steps will get you going. For a more permanent setup and further options, see the other documents linked to above.
 
 1. [[Download|https://github.com/devsnd/cherrymusic/releases]] the latest release and unpack.
+(Or `git clone --branch master https://github.com/devsnd/cherrymusic.git`.) 
 
 3. Run `python cherrymusic --setup --port 8080` inside the release directory.
 
