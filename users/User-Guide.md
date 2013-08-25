@@ -1,13 +1,19 @@
 ## Contents
 
-- [[Setup]]
+- [[Install]]
 - [[Configure]]
 - [[Run]]
 
 ## Quickstart
 
-    $ git clone --branch master https://github.com/devsnd/cherrymusic.git
-    $ cd cherrymusic
-    $ python cherrymusic --setup --port 8080
-	
-	$ firefox localhost:8080
+1. [[Download|https://github.com/devsnd/cherrymusic/releases]] the latest release and unpack
+
+3. Run
+
+        $ python cherrymusic --setup --port 8080
+
+4. Browse `http://localhost:8080`
+
+5. From then on, run
+
+        $ python cherrymusic
