@@ -44,13 +44,17 @@ where "CHERRYMUSIC-DIR" is the destination directory for the download.
 
 Required dependencies are:
 
-_python_, _cherrypy_.
+[_python_](http://python.org/download/releases/), [_cherrypy_](http://www.cherrypy.org/).
+
+If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
 
 #### Optional
 
 Optional dependencies are:
 
-_lame_, _vorbis-tools_, _flac_, _faad2_, _mpg123_, _ffmpeg_ (For live transcoding), _stagger_ (For ID3-Tag reading), _imagemagick_ (For automatic image resizing on displayed cover art)
+_lame_, _vorbis-tools_, _flac_, _faad2_, _mpg123_, _ffmpeg_ (For live transcoding), _stagger_ (For ID3-Tag reading; only with python 3), _imagemagick_ (For automatic image resizing on displayed cover art), _pyOpenSSL_ (For HTTPS support; only with python 2)
+
+If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
 
 # Configuration
 
