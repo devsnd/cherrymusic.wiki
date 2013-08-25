@@ -69,7 +69,7 @@ _lame_, _vorbis-tools_, _flac_, _faad2_, _mpg123_, _ffmpeg_
 - ID3-Tag reading:
 _stagger_ (works only with Python 3)
 
-- automatic image resizing on displayed cover art:
+- automatic resizing of displayed cover art:
 _imagemagick_ 
 
 - HTTPS support in Python 2:
