@@ -18,6 +18,10 @@ Please see the [CherryMusic page at the Arch Linux Wiki](https://wiki.archlinux.
 
 Soon to come! ~6arms1leg
 
+### Microsoft Windows
+
+Please see this [blog post](http://blog.kibotu.net/python/how-to-install-cherrymusic-on-windows-8-an-amazing-simplistic-but-powerful-music-streaming-server#sthash.2Yjt4mG8.dpuf).
+
 ## Generic
 
 CherryMusic is available here, on [GitHub](https://github.com/devsnd/cherrymusic). There are two branches, the stable branch _master_ and the development branch _devel_. If you do not depend on a completely stable version, the development version is recommended, as it includes all the newest features.
