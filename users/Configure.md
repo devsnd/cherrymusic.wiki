@@ -5,6 +5,9 @@
 - [[Manual setup|Configure#manual-setup]]
 - [[Fine tuning|Configure#fine-tuning]]
 - [[Tips & Tricks|Configure#tips---tricks]]
+    - [[Music in several locations|Configure#Music-in-several-locations]]
+    - [[CherryMusic as a systemd service|Configure#cherrymusic-as-a-systemd-service]]
+    - [[Running in a GNU Screen session|Configure#running-in-a-gnu-screen-session]]
 
 # Quick start
 
@@ -60,11 +63,9 @@ for available options.
 
 # Tips & Tricks
 
-## Symlinks in "basedir"
+## Music in several locations
 
-**Note:** This is only useful if your music is in different locations, e.g. on an internal hard drive **and** an external hard dirve.
-
-Probably, the most modular and flexible way of populating CherryMusic's music directory (called "basedir") is to create a dedicated directory and only symlink all paths to your music collections into that directory, e.g.:
+Probably the most modular and flexible way of populating CherryMusic's music directory (called "basedir") is to create a dedicated directory and only symlink all paths to your music collections into that directory, e.g.:
 
     $ mkdir ~/.local/share/cherrymusic/basedir
 
@@ -73,7 +74,7 @@ Probably, the most modular and flexible way of populating CherryMusic's music di
     $ ln -s /path/to/musicdir2 ~/.local/share/cherrymusic/basedir/musicdir2
 
 
-## Systemd service file
+## CherryMusic as a systemd service
 
 CherryMusic does not come with a daemon yet, but both CherryMusic _AUR_ packages, [stable](https://aur.archlinux.org/packages/cherrymusic/) and [devel](https://aur.archlinux.org/packages/cherrymusic-devel-git/), provide a _systemd service file_ that can be used on any _systemd_ operating system.
 
