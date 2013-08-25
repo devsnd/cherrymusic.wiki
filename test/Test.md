@@ -12,4 +12,4 @@ A Heading
 Another Heading
 ---------------
 
-[[_]]
+[[#another-heading]]
