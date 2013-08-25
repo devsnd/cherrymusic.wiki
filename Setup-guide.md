@@ -22,6 +22,8 @@ Soon to come! ~6arms1leg
 
 CherryMusic is available here, on [GitHub](https://github.com/devsnd/cherrymusic). There are two branches, the stable branch _master_ and the development branch _devel_. If you do not depend on a completely stable version, the development version is recommended, as it includes all the newest features.
 
+**There is no real installation process, just download CherryMusic and run it directly from the directory!**
+
 ### Stable version
 
 The latest stable version of CherryMusic is available as direct download [here](https://github.com/devsnd/cherrymusic/releases) or via _Git_:
