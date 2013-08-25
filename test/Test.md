@@ -12,4 +12,4 @@ A Heading
 Another Heading
 ---------------
 
-[[#another-heading]]
+[[up|Test#a-heading]]
