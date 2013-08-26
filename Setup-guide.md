@@ -1,13 +1,6 @@
-[CherryMusic](http://www.fomori.org/cherrymusic/) is a **music streaming server** based on [CherryPy](http://www.cherrypy.org/) and [jPlayer](http://jplayer.org/). It can be run remotely or on a single computer and is designed to handle huge music libraries of 3 TB and more; it also works well with small collections. In contrast to [MPD](http://www.musicpd.org/), [Icecast](http://www.icecast.org/) and the like, CherryMusic allows **multiple users** to log in via HTTP/HTTPS using a web browser, browse and search the music database, manage playlists and stream music to the browser.
-From the [CherryMusic][] website:
-
-> CherryMusic is a standalone music server written in python based on CherryPy and jPlayer. It is intended to be an alternative to Last.fm, Spotify, Grooveshark... you name it.
-
-The project is developed here, on [GitHub][].
+[CherryMusic](http://www.fomori.org/cherrymusic/) is a **music streaming server** based on [CherryPy](http://www.cherrypy.org/) and [jPlayer](http://jplayer.org/). It can be run remotely or on a single computer and is designed to handle huge music libraries of 3 TB and more; it also works well with small collections. In contrast to [MPD](http://www.musicpd.org/), [Icecast](http://www.icecast.org/) and the like, CherryMusic allows **multiple users** to log in via HTTP/HTTPS using a web browser, browse and search the music database, manage playlists and stream music to the browser. The project is developed here, on [GitHub][].
 
 The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [Python][] is available. To use the web client, any device with a modern browser will do.
-
-
 
 [CherryMusic]: http://fomori.org/cherrymusic/
 
