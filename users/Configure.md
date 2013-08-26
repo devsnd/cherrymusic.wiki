@@ -1,5 +1,3 @@
-*This page is part of the [[User Guide]].*
-
 # Contents
 - [[Quick start|Configure#quick-start]]
 - [[Manual setup|Configure#manual-setup]]
@@ -128,5 +126,3 @@ and the permissions should be changed:
     $ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service
 
 To finally enable and start the service, see section [[Systemd service file|Configure#systemd-service-file]] above.
-
-*This page is part of the [[User Guide]].*

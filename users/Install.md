@@ -1,5 +1,3 @@
-*This page is part of the [[User Guide]].*
-
 CherryMusic works on Linux, Windows and OS X and runs from everywhere you decide to put it. So, there's not really an installation process, you just [[get it and go|Install#generic]].
 
 However, there might be more [[OS-specific|Install#os-specific]] stuff available, like special information or whole packages  providing more automation. Anything of that kind we know about is listed here, on this page.
@@ -78,6 +76,3 @@ _pyOpenSSL_ (in Python 3 it works out of the box)
 If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
 
 If you do not want to install the dependency "Stagger" on your system, you can simply skip it. On the first start of CherryMusic, it will figure out that the optional dependency "Stagger" is missing and offer you to download a local copy into the CherryMusic directory, keeping your system clean.
-
-
-*This page is part of the [[User Guide]].*
