@@ -204,9 +204,42 @@ Probably the most modular and flexible way of populating CherryMusic's music dir
 
 ## systemd service
 
+### systemd service file
+
 CherryMusic does not come with a daemon yet, but both CherryMusic _AUR_ packages, [stable](https://aur.archlinux.org/packages/cherrymusic/) and [devel](https://aur.archlinux.org/packages/cherrymusic-devel-git/), provide a _systemd service file_ that can be used on any _systemd_ operating system.
 
+**NOTE:** If you are running [Arch Linux][] and installed one of the above mentioned _AUR_ packages, the _systemd service file_ is already in place. All you need to do is enable the service as described at the end of this section. However, it is recommended that you follow the Arch Linux specific instructions as mentioned in section [[OS-specific|Setup-guide#os-specific]].
+
+**File:** _/usr/lib/systemd/system/cherrymusic@.service_
+```
+[Unit]
+Description=CherryMusic server
+Requires=network.target
+After=network.target
+
+[Service]
+User=%I
+Type=simple
+ExecStart=/usr/bin/cherrymusic
+StandardOutput=null
+PrivateTmp=true
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+This file has to be placed into `/usr/lib/systemd/system/`:
+
+    $ sudo cp cherrymusic@.service /usr/lib/systemd/system/cherrymusic@.service
+
+and the permissions should be changed:
+
+    $ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service
+
 If you want CherryMusic to run as a system service and to automatically start on boot, simply do:
+
+### Start and enable the systemd service
 
 **Note:** Replace "USER" with the user that should run CherryMusic (do not use root!).
 
@@ -223,7 +256,7 @@ To keep CherryMusic running after logout, it can be run in a [GNU Screen](https:
 
     $ screen -d -m -S cherrymusic cherrymusic
 
-Since CherryMusic only writes the output to the GNU Screen session, there is nothing to control from within the session. It may be more convenient to use a [systemd][] service file (See section **Systemd service file** above.). However, this may still be useful for debugging.
+Since CherryMusic only writes the output to the GNU Screen session, there is nothing to control from within the session. It may be more convenient to use a [systemd][] service file (Also see section [[Systemd service|Setup-guide#systemd-service]] above.). However, this may still be useful for debugging.
 
 To run it in a GNU Screen session after boot, the following [systemd][] service file can also be used:
 
@@ -255,7 +288,9 @@ and the permissions should be changed:
 
     $ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service
 
-To finally enable and start the service, see section [[Systemd service file|Setup-guide#systemd-service]] above.
+To finally enable and start the service, see section [[Systemd service|Setup-guide#Start and enable the systemd service]] above.
+
+[Arch Linux]: https://www.archlinux.org
 
 
 # Troubleshooting
