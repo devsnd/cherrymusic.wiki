@@ -1,20 +1,18 @@
-[CherryMusic](http://www.fomori.org/cherrymusic/) is a **music streaming server** based on [CherryPy](http://www.cherrypy.org/) and [jPlayer](http://jplayer.org/). It can be run remotely or on a single computer and is designed to handle huge music libraries of 3 TB and more; it also works well with small collections. In contrast to [MPD](http://www.musicpd.org/), [Icecast](http://www.icecast.org/) and the like, CherryMusic allows **multiple users** to log in via HTTP/HTTPS using a web browser, browse and search the music database, manage playlists and stream music to the browser. The project is developed here, on [GitHub][].
+[CherryMusic][] is a **music streaming server** based on [CherryPy][] and [jPlayer][]. It can be run remotely or on a single computer and is designed to handle huge music libraries of 3 TB and more; it also works well with small collections. In contrast to [MPD][], [Icecast][] and the like, CherryMusic allows **multiple users** to log in via HTTP/HTTPS using a web browser, browse and search the music database, manage playlists and stream music to the browser. The project is developed here, on [GitHub][].
 
 The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [Python][] is available. To use the web client, any device with a modern browser will do.
 
-[CherryMusic]: http://fomori.org/cherrymusic/
 
-[Arch Linux Wiki]: https://wiki.archlinux.org/index.php/CherryMusic
+[CherryMusic]: http://fomori.org/cherrymusic
+[CherryPy]: http://www.cherrypy.org
+[jPlayer]: http://jplayer.org
+
+[MPD]: http://www.musicpd.org
+[Icecast]: http://www.icecast.org
 
 [GitHub]: https://github.com/devsnd/cherrymusic
 
-[latest stable release]: https://github.com/devsnd/cherrymusic/archive/master.zip
-
-[latest devel version]: https://github.com/devsnd/cherrymusic/archive/devel.zip
-
-[Python]: http://python.org/download/releases/
-[CherryPy]: http://www.cherrypy.org/
-[jPlayer]: http://jplayer.org/
+[Python]: http://python.org/download/releases
 
 
 ***
@@ -24,6 +22,7 @@ The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [
 maybe we should create a seperate page for all ms windows related stuff and add a link here? while gnu/linux distributions are at least similar, the configuration on ms windows is completely different and could get readers confused if also added to this page. ~6arms1leg
 
 ***
+
 
 # Contents
 
@@ -58,7 +57,7 @@ The following steps will get you going. For a more permanent setup and further o
 
 CherryMusic works on **Linux**, **Windows** and **OS X** and runs from everywhere you decide to put it. So, there's not really an installation process, you just [[get it and go|Setup-guide#generic]].
 
-However, there might be more [[OS-specific|Setup-guide#os-specific]] stuff available, like special information or whole packages  providing more automation. Anything of that kind we know about is listed here.
+However, there might be more [[OS-specific|Setup-guide#os-specific]] stuff available, like special information or whole packages providing more automation. Anything of that kind we know about is listed here.
 
 ## OS specific
 
@@ -74,6 +73,8 @@ Soon to come! ~6arms1leg
 
 Please see this [blog post](http://blog.kibotu.net/python/how-to-install-cherrymusic-on-windows-8-an-amazing-simplistic-but-powerful-music-streaming-server).
 
+
+[Arch Linux Wiki]: https://wiki.archlinux.org/index.php/CherryMusic
 
 ## Generic
 
@@ -98,9 +99,13 @@ For a more up-to-date version with experimental features, download the [latest d
 where `CHERRYMUSIC-DIR` is the destination directory for the download.
 
 
+[latest stable release]: https://github.com/devsnd/cherrymusic/archive/master.zip
+[latest devel version]: https://github.com/devsnd/cherrymusic/archive/devel.zip
+
+
 # Dependencies
 
-### Required Dependencies
+## Required Dependencies
 
 - [Python][] (>= 2.6, >=3.2 preferred),
 - [CherryPy][] (>= 3).
@@ -109,7 +114,7 @@ If possible, you should install these via your system's package management (on U
 
 If you do not want to install CherryPy on your system, you can also use a local copy in your CherryMusic directory instead: When CherryMusic does not find CherryPy on startup, it will offer to download a copy of it into its own directory, keeping your system clean.
 
-### Optional Dependencies
+## Optional Dependencies
 
 Optional dependencies are:
 
@@ -125,6 +130,10 @@ _[imagemagick][]_
 - HTTPS support in Python 2:
 _[pyOpenSSL][]_ (in Python 3 it works out of the box)
 
+If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
+
+If you do not want to install _stagger_ on your system, you can simply skip it. On the first start of CherryMusic, it will figure out that _stagger_ is missing and offer you to download a local copy into the CherryMusic directory, keeping your system clean.
+
 
 [lame]: http://lame.sourceforge.net
 [vorbis-tools]: https://www.xiph.org/vorbis
@@ -137,11 +146,6 @@ _[pyOpenSSL][]_ (in Python 3 it works out of the box)
 [pyOpenSSL]: https://pypi.python.org/pypi/pyOpenSSL
 
 
-If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
-
-If you do not want to install _stagger_ on your system, you can simply skip it. On the first start of CherryMusic, it will figure out that _stagger_ is missing and offer you to download a local copy into the CherryMusic directory, keeping your system clean.
-
-
 # Configuration
 
 ## Setup in Browser
@@ -150,7 +154,7 @@ To just get it up and running with a basic setup, issue:
 
     $ python cherrymusic --setup --port 8080
 
-and open the address "localhost:8080" in your browser (e.g. with [Firefox](https://mozilla.org/firefox)):
+and open the address "localhost:8080" in your browser (e.g. with [Firefox][]):
 
     $ firefox localhost:8080
 
@@ -158,6 +162,8 @@ This will let you configure the most important options from within the browser, 
 
 If you want CherryMusic to run as a system service and to automatically start on boot, see section [[Systemd service|Setup-guide#systemd-service]] below.
 
+
+[Firefox]: https://mozilla.org/firefox
 
 ## Manual setup
 
@@ -177,14 +183,13 @@ port = 8080
 [...]
 ```
 
-Open the address "localhost:8080" in your browser (e.g. with [Firefox](https://mozilla.org/firefox)) to create an admin account:
+Open the address "localhost:8080" in your browser (e.g. with [Firefox][]) to create an admin account:
 
     $ firefox localhost:8080
 
 After logging in, populate the search database by clicking _Update Music Library_ in the _Admin_ panel.
 
 If you want CherryMusic to run as a system service and to automatically start on boot, see section [[Systemd service file|Setup-guide#systemd-service]] below. There are many more options; [[Fine tuning|Setup-guide#fine-tuning]] has more information.
-
 
 ## Fine tuning
 
@@ -206,7 +211,6 @@ Probably the most modular and flexible way of populating CherryMusic's music dir
     $ mkdir ~/.local/share/cherrymusic/basedir
     $ ln -s /path/to/musicdir1 ~/.local/share/cherrymusic/basedir/musicdir1
     $ ln -s /path/to/musicdir2 ~/.local/share/cherrymusic/basedir/musicdir2
-
 
 ## systemd service
 
@@ -254,7 +258,9 @@ If you want CherryMusic to run as a system service and to automatically start on
 
 Note that although the CherryMusic service is now run as the user "USER", the service calls still have to be given as root.
 
-[systemd]: http://freedesktop.org/wiki/Software/systemd/
+
+[Arch Linux]: https://www.archlinux.org
+[systemd]: http://freedesktop.org/wiki/Software/systemd
 
 ## Running in a GNU Screen session
 
@@ -295,8 +301,6 @@ and the permissions should be changed:
     $ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service
 
 To finally enable and start the service, see section [[Systemd service|Setup-guide#Start and enable the systemd service]] above.
-
-[Arch Linux]: https://www.archlinux.org
 
 
 # Troubleshooting
