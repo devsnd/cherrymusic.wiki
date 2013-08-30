@@ -112,23 +112,28 @@ If you do not want to install CherryPy on your system, you can also use a local 
 Optional dependencies are:
 
 - live transcoding:
-_lame_, _vorbis-tools_, _flac_, _faad2_, _mpg123_, _ffmpeg_
+_[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_, _[ffmpeg][]_
 
 - ID3-Tag reading:
-_stagger_ (works only with Python 3)
+_[stagger][]_ (works only with Python 3)
 
 - automatic resizing of displayed cover art:
-_imagemagick_
+_[imagemagick][]_
 
 - HTTPS support in Python 2:
-_pyOpenSSL_ (in Python 3 it works out of the box)
+_[pyOpenSSL][]_ (in Python 3 it works out of the box)
 
-[stagger]: https://pypi.python.org/pypi/stagger
+
 [lame]: http://lame.sourceforge.net
-[vorbis]: http://www.vorbis.com/
-[audiocoding]: http://www.audiocoding.com/
+[vorbis-tools]: https://www.xiph.org/vorbis
+[flac]: https://www.xiph.org/flac
+[faad2]: http://www.audiocoding.com
+[mpg123]: http://sourceforge.net/projects/mpg123
+[ffmpeg]: http://ffmpeg.org
+[stagger]: https://pypi.python.org/pypi/stagger
+[imagemagick]: http://www.imagemagick.org
 [pyOpenSSL]: https://pypi.python.org/pypi/pyOpenSSL
-[imagemagick]: http://www.imagemagick.org/
+
 
 If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
 
