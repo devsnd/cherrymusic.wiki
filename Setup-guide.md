@@ -182,14 +182,18 @@ Open the address "localhost:8080" in your browser (e.g. with [Firefox](https://m
 After logging in, populate the search database by clicking _Update Music Library_ in the _Admin_ panel.
 
 If you want CherryMusic to run as a system service and to automatically start on boot, see section [[Systemd service file|Setup-guide#systemd-service]] below. There are many more options; [[Fine tuning|Setup-guide#fine-tuning]] has more information.
+
+
 ## Fine tuning
 
+The configuration of CherryMusic is done in the file `~/.config/cherrymusic/cherrymusic.conf`. The comments in this file should explain all options. If you need further explanations, read the man pages.
 CherryMusic comes with well-documented manpages. See
 
     $ man cherrymusic
     $ man cherrymusic.conf
 
-for available options.
+for all available options.
+
 
 # Tips and Tricks
 
