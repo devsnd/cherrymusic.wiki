@@ -21,6 +21,8 @@ The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [
 
 **AS OF NOW, THIS WIKI IS RATHER *NIX SPECIFIC. PLEASE HELP TO MAKE THIS PAGE MORE MS WINDOWS FRIENDLY AND REMOVE THIS NOTE WHEN ALL SECTIONS ARE DONE!**
 
+maybe we should create a seperate page for all ms windows related stuff and add a link here? while gnu/linux distributions are at least similar, the configuration on ms windows is completely different and could get readers confused if also added to this page. ~6arms1leg
+
 ***
 
 # Contents
