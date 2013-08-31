@@ -1,1 +1,0 @@
-*This page is part of the [[User Guide]].*
