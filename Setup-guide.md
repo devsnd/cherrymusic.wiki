@@ -75,7 +75,9 @@ Soon to come! ~6arms1leg
 
 ### Microsoft Windows
 
-Please see this [blog post](http://blog.kibotu.net/python/how-to-install-cherrymusic-on-windows-8-an-amazing-simplistic-but-powerful-music-streaming-server).
+Please see the [[Microsoft Windows setup guide]] in our wiki.
+
+Also, check out this [blog post](http://blog.kibotu.net/python/how-to-install-cherrymusic-on-windows-8-an-amazing-simplistic-but-powerful-music-streaming-server).
 
 
 [Arch Linux Wiki]: https://wiki.archlinux.org/index.php/CherryMusic
