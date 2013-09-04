@@ -1,0 +1,32 @@
+We're always looking for people who want to help develop CherryMusic. If you want to contribute, here are some things you can do:
+
+Report issues and feature requests.
+    If you find anything wrong or missing, make it an issue in our `Github issue tracker`_.
+    We're generally very quick to respond, and would sell our grandmothers' dentures to get
+    the issue count to zero. In the meantime, we try to fix stuff as hard as possible.
+
+    You get bonus points and our eternal gratitude if you `find an existing issue`_ 
+    that relates to your quest. You could add some information to it, or reference it in
+    your own issue by including its issue number ("#123") in the text.
+
+    Interesting details for a bug report are:
+
+    - what went wrong,
+    - how to reproduce the error,
+    - expected correct behavior, 
+    - any error messages you get from the web client or the server console,
+    - version and type of your Python interpreter, browser and operating system.
+
+.. _Github issue tracker: https://github.com/devsnd/cherrymusic/issues
+.. _find an existing issue: https://github.com/devsnd/cherrymusic/search?&type=Issues
+
+Edit the wiki.
+    Yes, you could.
+
+Use the ``devel`` branch.
+    Indeed.
+
+Write some code.
+    You totally should!
+
+
