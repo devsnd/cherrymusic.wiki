@@ -1,8 +1,8 @@
 Welcome to the CherryMusic wiki!
 
-### Installation and configuration
+### Install, configure, troubleshoot
 
-The [[Setup Guide]] is your friend. Install, configure, troubleshoot, it's all there.
+The [[Setup Guide]] is your friend. 
 
 If you think you can improve something, feel free to edit away!
 
