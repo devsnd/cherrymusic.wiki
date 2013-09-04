@@ -1,4 +1,4 @@
-We're always looking for people who want to help develop CherryMusic. If you want to contribute, you're one of our favorite people! 
+We're always looking for help in developing CherryMusic. If you want to contribute, you're one of our favorite people! 
 
 Here are some things you could do:
 
