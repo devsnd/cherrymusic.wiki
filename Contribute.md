@@ -1,9 +1,11 @@
-We're always looking for people who want to help develop CherryMusic. If you want to contribute, here are some things you can do:
+We're always looking for people who want to help develop CherryMusic. If you want to contribute, you're one of our favorite people! 
 
-- [[Report issues and feature requests]]
-- [[Edit the wiki]]
-- [[Use the `devel` branch]]
-- [[Write some code]]
+Here are some things you could do:
+
+- [[Report issues and feature requests|Contribute#report-issues-and-feature-request]]
+- [[Edit the wiki|Contribute#edit-the-wiki]]
+- [[Use the `devel` branch|Contribute#use-the-devel-branch]]
+- [[Write some code|Contribute#write-some-code]]
 
 
 ## Report issues and feature requests
