@@ -21,7 +21,12 @@ Report issues and feature requests.
 .. _find an existing issue: https://github.com/devsnd/cherrymusic/search?&type=Issues
 
 Edit the wiki.
-    
+    If you think some helpful information is missing from our wiki, or if you find a 
+    mistake, feel free to remedy the situation. Simply click ``Edit Page`` and go, even 
+    if only a typo bothers you.
+
+    Pages are written in Markdown (except for this one, apparently), and here's some
+    more stuff you can do with a wiki page. https://github.com/gollum/gollum/blob/v2.0.0/README.md
 
 Use the ``devel`` branch.
     Indeed.
