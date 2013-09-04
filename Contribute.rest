@@ -21,12 +21,15 @@ Report issues and feature requests.
 .. _find an existing issue: https://github.com/devsnd/cherrymusic/search?&type=Issues
 
 Edit the wiki.
-    Yes, you could.
+    
 
 Use the ``devel`` branch.
     Indeed.
 
+Create a package for your OS.
+    We love you.
+
 Write some code.
-    You totally should!
+    Hell yeah!
 
 
