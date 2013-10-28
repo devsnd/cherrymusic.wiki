@@ -22,6 +22,7 @@ The deployment script ```deploy.py``` requires:
 You can make changes, test them and submit them without having installed the deploy requirements using the ```devel=True``` GET parameter.
 
 ### folder structure:
+it's a bit messy, needs to be split into fronend and backend i guess
 
     ├── audioread ------>           A little library we bundled to read basic audio file information
     │   ├── ... 
