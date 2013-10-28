@@ -3,9 +3,6 @@ Information, resources and conventions concerning cherrymusic development
 [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=master)](https://travis-ci.org/devsnd/cherrymusic) master   
 [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=devel)](https://travis-ci.org/devsnd/cherrymusic) devel
 
-# RESTful Interface definition (in developement!)#
-[[RESTful Interface definition |RESTful-Interface]]
-
 # Front-End Developement #
 CherryMusic switched to using bootstrap 3 with less-css. less-css is normally compiled offline and then deployed with the application. We went with a hybrid approach (compiled and minified as default; raw and self-compiling for developement) so we can keep up the developement speed. We've chosen the same approach for the javascript.
 
@@ -29,6 +26,9 @@ You can make changes, test them and submit them without having installed the dep
 *travis* provides [browser plugins](http://about.travis-ci.org/docs/user/browser-extensions/) to display project build status while browsing github. (for firefox, chrome and opera, currently.)  
 Add `[ci skip]` to the commit message to [skip a CI build](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) for a commit.
 
+
+# RESTful Interface definition (in developement!)#
+[[RESTful Interface definition |RESTful-Interface]]
 
 # Release #
 Here's the recommended way to create a new release from the current devel branch.
