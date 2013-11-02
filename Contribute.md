@@ -81,7 +81,7 @@ actual server, it's much more convenient to use an OS-specific distribution pack
 
 *You* run a CherryMusic server and are gorgeously in love with it? You're convinced
 other people will love it, too, if only they wouldn't have to figure out the other
-shit all by themselves? And you'd like to help them out?
+stuff all by themselves? And you'd like to help them out?
 
 If so, we'd like to help you. Get in touch! The best way to do that around here is
 to [open an issue](https://github.com/devsnd/cherrymusic/issues/new), I guess.
