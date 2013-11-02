@@ -43,11 +43,11 @@ The following steps will get you going. For a more permanent setup and further o
 1. [Download](https://github.com/devsnd/cherrymusic/releases) the latest release and unpack.
     - Or `git clone -b master https://github.com/devsnd/cherrymusic.git`.
 
-3. Run `python cherrymusic --setup --port 8080` in the CherryMusic directory.
+2. Run `python cherrymusic --setup --port 8080` in the CherryMusic directory.
 
-4. Go to `http://localhost:8080` for basic configuration and later the web client.
+3. Go to `http://localhost:8080` for basic configuration and later the web client.
 
-5. From then on, run `python cherrymusic` to start the server.
+4. From then on, run `python cherrymusic` to start the server.
 
 
 # Installation
