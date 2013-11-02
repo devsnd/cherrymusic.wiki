@@ -17,7 +17,7 @@ The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [
 
 ***
 
-**As of now, this wiki is rather *NIX specific. Please help and contribute to this wiki to make this page more microsoft windows friendly**
+**As of now, this wiki is rather *NIX specific. Please contribute to this wiki to make this page more microsoft windows friendly**
 
 ***
 
