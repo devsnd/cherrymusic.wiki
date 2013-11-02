@@ -17,17 +17,9 @@ The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [
 
 ***
 
-**AS OF NOW, THIS WIKI IS RATHER *NIX SPECIFIC. PLEASE HELP TO MAKE THIS PAGE MORE MS WINDOWS FRIENDLY AND REMOVE THIS NOTE WHEN ALL SECTIONS ARE DONE!**
+**As of now, this wiki is rather *NIX specific. Please help and contribute to this wiki to make this page more microsoft windows friendly**
 
->>> maybe we should create a seperate page for all ms windows related stuff and add a link here? while gnu/linux distributions are at least similar, the configuration on ms windows is completely different and could get readers confused if also added to this page. ~6arms1leg
-
->> that's what [[Setup-guide#microsoft-windows]] is for, innit? or if the concern is about paths, we could always add a section *"where's my %#^$%$ config file/database?"*. ~til
-
-> that's what i had in mind, too. adding another link in [[Setup-guide#microsoft-windows]] to another internal wiki page for ms windows and changing the note above to guide ms windows users directly to the ms windows specific section. agreed? ~6arms1leg
-
-yup. ~til
 ***
-
 
 # Contents
 
@@ -69,10 +61,6 @@ However, there might be more [[OS-specific|Setup-guide#os-specific]] stuff avail
 ### Arch Linux
 
 Please see the CherryMusic page at the [Arch Linux Wiki][].
-
-### Debian
-
-Soon to come! ~6arms1leg
 
 ### Microsoft Windows
 
