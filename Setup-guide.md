@@ -113,14 +113,20 @@ If you do not want to install CherryPy on your system, you can also use a local 
 
 Optional dependencies are:
 
-- live transcoding:
+- Live transcoding:
 _[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_, _[ffmpeg][]_
 
 - ID3-Tag reading:
 _[stagger][]_ (works only with Python 3)
 
-- automatic resizing of displayed cover art:
+- Automatic resizing of displayed cover art:
 _[imagemagick][]_
+
+- For special character search terms:
+_[python-unidecode][]_
+
+- For the GTK system tray icon:
+_[python-gobject][]_
 
 - HTTPS support in Python 2:
 _[pyOpenSSL][]_ (in Python 3 it works out of the box)
@@ -138,6 +144,8 @@ If you do not want to install _stagger_ on your system, you can simply skip it. 
 [ffmpeg]: http://ffmpeg.org
 [stagger]: https://pypi.python.org/pypi/stagger
 [imagemagick]: http://www.imagemagick.org
+[python-unidecode]: https://pypi.python.org/pypi/Unidecode
+[python-gobject]: https://live.gnome.org/PyGObject
 [pyOpenSSL]: https://pypi.python.org/pypi/pyOpenSSL
 
 
