@@ -62,14 +62,17 @@ However, there might be more [[OS-specific|Setup-guide#os-specific]] stuff avail
 
 Please see the CherryMusic page at the [Arch Linux Wiki][].
 
+[Arch Linux Wiki]: https://wiki.archlinux.org/index.php/CherryMusic
+
 ### Microsoft Windows
 
-Please see the [[Microsoft Windows setup guide]] in our wiki.
+You need to [install the python runtime](http://www.python.org/download/releases/) for CherryMusic to work. We recommend to use the latest version of python 3.
 
-Also, check out this [blog post](http://blog.kibotu.net/python/how-to-install-cherrymusic-on-windows-8-an-amazing-simplistic-but-powerful-music-streaming-server).
+[Add the python executable to your ```%PATH%```](http://superuser.com/a/143121/122208) environment variable for easier access in the command line.
 
+Open your command line using ```Windows + R``` and navigate to the folder where you have downloaded and uncompressed CherryMusic.
 
-[Arch Linux Wiki]: https://wiki.archlinux.org/index.php/CherryMusic
+Configure and start the server as described in the [[Configuration section|Setup-guide#Configuration]]
 
 ## Generic
 
