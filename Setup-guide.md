@@ -70,7 +70,7 @@ You need to [install the python runtime](http://www.python.org/download/releases
 
 [Add the python executable to your ```%PATH%```](http://superuser.com/a/143121/122208) environment variable for easier access in the command line.
 
-Open your command line using ```Windows + R``` and navigate to the folder where you have downloaded and uncompressed CherryMusic.
+Open your command line using ```Windows + R``` and entering ```cmd``. Navigate to the folder where you have downloaded and uncompressed CherryMusic using the ```cd``` commmand.
 
 Configure and start the server as described in the [[Configuration section|Setup-guide#Configuration]]
 
