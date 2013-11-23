@@ -64,6 +64,10 @@ Please see the CherryMusic page at the [Arch Linux Wiki][].
 
 [Arch Linux Wiki]: https://wiki.archlinux.org/index.php/CherryMusic
 
+### Debian (Wheezy)
+
+Please see [this excellent post](http://fomori.org/blog/?p=687) for a step-by-step guide to install and configure CherryMusic on Debian Wheezy.
+
 ### Microsoft Windows
 
 You need to [install the Python runtime](http://www.python.org/download/releases/) for CherryMusic to work. We recommend to use the latest version of Python 3.
