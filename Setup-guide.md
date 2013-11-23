@@ -66,7 +66,7 @@ Please see the CherryMusic page at the [Arch Linux Wiki][].
 
 ### Debian (Wheezy)
 
-Please see [this excellent post](http://fomori.org/blog/?p=687) for a step-by-step guide to install and configure CherryMusic on Debian Wheezy.
+Please see [this excellent blog post](http://fomori.org/blog/?p=687) for a step-by-step guide to install and configure CherryMusic on Debian Wheezy.
 
 ### Microsoft Windows
 
