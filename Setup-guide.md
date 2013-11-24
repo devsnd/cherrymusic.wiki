@@ -320,6 +320,10 @@ To finally enable and start the service, see section [[Systemd service|Setup-gui
 
 An active flash blocker can interfere with the web frontend. If you have trouble with things like track selection or playback, try whitelisting the server in your browser's flash blocker/plugin manager.
 
+## CherryMusic does not load on Android Chrome
+
+This might be due to AdBlock Plus being installed in the browser. CM doesn't feature any ads, so the error is on their side.
+
 ## Microsoft Windows
 If you are using MS Windows the following error may occur:
 ```
