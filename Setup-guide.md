@@ -313,6 +313,14 @@ and the permissions should be changed:
 
 To finally enable and start the service, see section [[Systemd service|Setup-guide#Start and enable the systemd service]] above.
 
+# 3rd Party Extensions
+
+  - Playback control plugin for Firefox:
+
+    https://addons.mozilla.org/en-US/firefox/addon/cherrymusic-control/
+
+    which is also developed on github: https://github.com/Sets88/cherrymusicctrl
+
 
 # Troubleshooting
 
