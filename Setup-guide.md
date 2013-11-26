@@ -33,6 +33,7 @@ The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [
     - [[Manual Setup|Setup-guide#manual-setup]]
     - [[Fine Tuning|Setup-guide#fine-tuning]]
     - [[Tips and Tricks|Setup-guide#tips-and-tricks]]
+- [[3rd Party Extensions|Setup-guide#3rd-party-extensions]]
 - [[Troubleshooting|Setup-guide#troubleshooting]]
 
 
