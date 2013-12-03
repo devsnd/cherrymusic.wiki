@@ -17,8 +17,8 @@ The following steps will get you going. For a more permanent setup and further o
 2. [Download](https://github.com/devsnd/cherrymusic/releases) the latest release and unzip.
 
 3. Open a console:
-    - Press `[Windows Key]` + `[R]` and then `[Enter]`.
-    - Type `cmd` and then press `[Enter]` again.
+    - Press `[Windows Key]` + `[R]`.
+    - Type `cmd` and then press `[Enter]`.
 
 4. Navigate to your CherryMusic folder:
 `cd \path\to\cherrymusic`
