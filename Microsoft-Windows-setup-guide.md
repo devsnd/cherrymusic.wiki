@@ -14,13 +14,23 @@ The following steps will get you going. For a more permanent setup and further o
 
 1. Install [Python][].
 
-2. [Download](https://github.com/devsnd/cherrymusic/releases) the latest release and unzip.
+2. [Download] (http://www.cherrypy.org/) the latest release of CherryPy and Unzip
 
 3. Open a console:
     - Press `[Windows Key]` + `[R]`.
     - Type `cmd` and then press `[Enter]`.
+    - Navigate to your CherryPy folder:
+    - `cd \path\to\cherrypy`
+    - Run `python setup.py` in the CherryPy directory.
 
-4. Navigate to your CherryMusic folder:
+
+3. [Download](https://github.com/devsnd/cherrymusic/releases) the latest release of CherryMusic and unzip.
+
+4. Open a console:
+    - Press `[Windows Key]` + `[R]`.
+    - Type `cmd` and then press `[Enter]`.
+
+5. Navigate to your CherryMusic folder:
 `cd \path\to\cherrymusic`
 
 5. Run `python cherrymusic --setup --port 8080` in the CherryMusic directory.
@@ -36,4 +46,3 @@ Replace *USERNAME* with your user name.
 
 
 [Python]: http://www.python.org/getit
-
