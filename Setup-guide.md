@@ -316,7 +316,7 @@ To finally enable and start the service, see section [[Systemd service|Setup-gui
 
 # 3rd Party Extensions
 
-  - Playback control plugin for Firefox:
+  - CherryMusic Control - A Playback control plugin for Firefox:
 
     https://addons.mozilla.org/en-US/firefox/addon/cherrymusic-control/
 
