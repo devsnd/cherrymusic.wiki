@@ -123,7 +123,7 @@ If you do not want to install CherryPy on your system, you can also use a local 
 Optional dependencies are:
 
 - Live transcoding:
-_[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_, _[ffmpeg][]_
+_[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_ or _[ffmpeg][]_ (which replaces the abovementioned codecs plus adds WMA decoding)
 
 - ID3-Tag reading:
 _[stagger][]_ (works only with Python 3)
