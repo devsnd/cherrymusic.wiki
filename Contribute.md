@@ -6,7 +6,7 @@ Here are some things you could do:
 - [[Use the devel branch|Contribute#use-the-devel-branch]]
 - [[Edit the wiki|Contribute#edit-the-wiki]]
 - [[Write some code|Contribute#write-some-code]]
-- [[Be a superstar (Maintain a package)|Contribute#maintain-a-package-for-your-os]]
+- [[Maintain a package|Contribute#maintain-a-package-for-your-os]]
 
 
 ## Report issues and feature requests
@@ -34,7 +34,7 @@ Interesting **details for a bug report** are:
 
 
 ## Use the `devel` branch
-> *Because you're the devel's advocate.*
+> *In Soviet Russia, devel tracks you!*
 
 CherryMusic releases happen every other month if we're not procrastinating, and every 
 month if we are. In the meantime, to stay on top of the latest developments, you're
