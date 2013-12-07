@@ -3,6 +3,12 @@ Information, resources and conventions concerning cherrymusic development
 [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=master)](https://travis-ci.org/devsnd/cherrymusic) master   
 [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=devel)](https://travis-ci.org/devsnd/cherrymusic) devel
 
+# Contents #
+
+- [[Front-End Development|Development#front-end-development]]
+- [[Continuous Integration|Development#continuous-integration]]
+- [[Useful Links|Development#useful-links]]
+
 # Front-End Developement #
 CherryMusic switched to using [Bootstrap 3](http://getbootstrap.com/) which in turn uses [less-css](http://lesscss.org/). less-css is basically css with macros and is normally compiled offline and then deployed with the web-application. We went with a hybrid approach; For the end-user we compile and minify everything. This is the default front-end. For developing, we have a raw and self-compiling version, so we can keep up the developement speed. We've chosen the same approach for the javascript.
 
@@ -202,40 +208,15 @@ Here's the recommended way to create a new release from the current devel branch
         $ git push --tags
 
 
-# Github RSS Feeds #
-Useful news feeds to keep up to date
 
-## Personal news ##
+# Useful links #
 
-After logging in, the github home page shows your personal news feed. On the same page, there's a link to the RSS feed of this stream, currently towards the top right corner. In general, it takes the form of
+## API ##
 
-    https://github.com/$USER.private.atom?token=$APITOKEN
+- [designing RESTful web services](https://speakerdeck.com/u/dzuelke/p/designing-http-interfaces-and-restful-web-services-sflivesanfrancisco2012-2012-09-27)
 
-There seems to be now way to find out one's API token without finding this RSS link.
+## git ##
 
-
-## Branch commits ##
-
-generally:  `https://github.com/$USER/$REPOSITORY/commits/$BRANCH.atom`
-
-With diff:   `http://github-rss.heroku.com/?feed=$FEEDURL`
-
-**master:** [https://github.com/devsnd/cherrymusic/commits/master.atom](https://github.com/devsnd/cherrymusic/commits/master.atom)
-
-**devel:** [https://github.com/devsnd/cherrymusic/commits/devel.atom](https://github.com/devsnd/cherrymusic/commits/devel.atom)
-
-Since cherrymusic is a public repository, there's no need for authentication.
-
-## Wiki
-
-Changes: [https://github.com/devsnd/cherrymusic/wiki.atom](https://github.com/devsnd/cherrymusic/wiki.atom)
-
-# API #
-
-[designing RESTful web services](https://speakerdeck.com/u/dzuelke/p/designing-http-interfaces-and-restful-web-services-sflivesanfrancisco2012-2012-09-27)
-
-# links about working with git #
-just some ideas...
 - [branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [workflow](http://reinh.com/blog/2009/03/02/a-git-workflow-for-agile-teams.html)
 - [commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
