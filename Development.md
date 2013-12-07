@@ -139,9 +139,23 @@ it's a bit messy, needs to be split into fronend and backend i guess
 
 
 # Continuous Integration #
-[travis-ci] (http://about.travis-ci.org/docs/) tests certain branches after commits to github. `.travis.yml` contains the relevant configuration.  
-*travis* provides [browser plugins](http://about.travis-ci.org/docs/user/browser-extensions/) to display project build status while browsing github. (for firefox, chrome and opera, currently.)  
-Add `[ci skip]` to the commit message to [skip a CI build](http://about.travis-ci.org/docs/user/how-to-skip-a-build/) for a commit.
+
+### Automatic Tests [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=devel)](https://travis-ci.org/devsnd/cherrymusic)
+
+[travis-ci][] tests certain branches after commits to github. [`.travis.yml`][] contains the relevant configuration. There are [browser plugins][] to display project build status while browsing github. 
+Add `[ci skip]` to the commit message to *skip a CI build* for a commit.
+
+[travis-ci]: http://about.travis-ci.org/docs/
+[`.travis.yml`]: .travis.yml
+[`.travis.yml` absolute]: https://github.com/devsnd/cherrymusic/blob/devel/.travis.yml
+[browser plugins]: http://about.travis-ci.org/docs/user/browser-extensions/
+
+
+### Coverage Reports [![Coverage Status](https://coveralls.io/repos/devsnd/cherrymusic/badge.png?branch=devel)](https://coveralls.io/r/devsnd/cherrymusic?branch=devel)
+
+Our travis builds are tracked and analyzed for test coverage by [coveralls.io][]. Again, [`.travis.yml`][] is relevant.
+
+[coveralls.io]: https://coveralls.io/r/devsnd/cherrymusic
 
 
 # RESTful Interface definition (in developement!)#
