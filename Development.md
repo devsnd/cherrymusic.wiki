@@ -8,6 +8,7 @@ Information, resources and conventions concerning cherrymusic development
 - [[Front-End Development|Development#front-end-development]]
 - [[Back-End Development|Development#back-end-development]]
 - [[Continuous Integration|Development#continuous-integration]]
+- [[Release Checklist|Development#release-checklist]]
 - [[Useful Links|Development#useful-links]]
 
 # Front-End Developement #
