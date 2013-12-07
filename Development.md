@@ -146,8 +146,7 @@ it's a bit messy, needs to be split into fronend and backend i guess
 Add `[ci skip]` to the commit message to *skip a CI build* for a commit.
 
 [travis-ci]: http://about.travis-ci.org/docs/
-[`.travis.yml`]: .travis.yml
-[`.travis.yml` absolute]: https://github.com/devsnd/cherrymusic/blob/devel/.travis.yml
+[`.travis.yml`]: https://github.com/devsnd/cherrymusic/blob/devel/.travis.yml
 [browser plugins]: http://about.travis-ci.org/docs/user/browser-extensions/
 
 
