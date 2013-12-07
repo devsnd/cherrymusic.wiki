@@ -90,67 +90,35 @@ Our travis builds are tracked and analyzed for test coverage by [coveralls.io][]
 # RESTful Interface definition (in developement!)#
 [[RESTful Interface definition |RESTful-Interface]]
 
-# Release #
+# Release Checklist #
 Here's the recommended way to create a new release from the current devel branch.
 
-1. **Set up a virtualenv.**
 
-        $ virtualenv release
-        $ source release/bin/activate
-        $ pip install cherrypy
-        $ cd release
+1. **Create release branch**
 
-2. **Check out the current devel/HEAD.**
+        $ git checkout devel && git checkout -b release
 
-        $ git clone --branch devel git@github.com:devsnd/cherrymusic.git
-        $ cd cherrymusic
-
-3. **Test.**
+2. **Test**
 
         $ ./runtests
-        $ python setup.py -q install
-        $ cherrymusic
-        $ firefox localhost:8080
 
-4. **Fix.**
+3. **Bump the version**
+    - `VERSION` in `cherrymusicserver/__init__.py`
+    - add `CHANGES`
 
-        $ # ...
-        $ git commit ...
-        $ git push
+4. **Create the release commit**
 
-5. **Bump the version.**
-    - `cherrymusicserver/__init__.py`
-    - `CHANGES`
-    - `README.md`
-
-6. **Create the release commit.**
-
-        $ git status    # only the files above should have changed
-        $ git diff      # if you wanna doublecheck
         $ git commit --all -m "version X.Y.Z"
 
-7. **Push the release commit**
-
-        $ git push
-
-    (If upstream has changes, revert them.)
-
-8. **Tag the release commit.**
+5. **Create annotated tag with release number**
 
         $ git tag -a "X.Y.Z" [-m <MESSAGE>]
 
-9. **Bring master up to date.**
+6. **Merge into `devel` and `master`, then push.**
 
-        $ git checkout master
-        $ git merge --ff-only "X.Y.Z"
-
-    This should work as a commit-less fast forward merge, since master should be in the history of the tag.
-
-10. **Push.**
-
-        $ git push --tags
-
-
+        $ git checkout devel && git merge release \
+        && git checkout master && git merge --ff-only release \
+        && git push --tags origin && git branch -d release
 
 # Useful links #
 
