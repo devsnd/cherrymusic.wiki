@@ -274,6 +274,12 @@ Note that although the CherryMusic service is now run as the user "USER", the se
 [Arch Linux]: https://www.archlinux.org
 [systemd]: http://freedesktop.org/wiki/Software/systemd
 
+## Running as Debian Daemon
+
+There is a script to start/stop/restart/update CM in debian, kindly provided by Lord-Simon, see here: 
+
+https://github.com/Lord-Simon/Scripts/blob/master/cherrymusic
+
 ## Running in a GNU Screen session
 
 To keep CherryMusic running after logout, it can be run in a [GNU Screen](https://www.gnu.org/software/screen/) session.
