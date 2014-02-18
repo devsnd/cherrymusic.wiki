@@ -339,6 +339,11 @@ An active flash blocker can interfere with the web frontend. If you have trouble
 
 This might be due to AdBlock Plus being installed in the browser. CM doesn't feature any ads, so the error is on their side.
 
+## To login to CherryMusic from your other devices
+In your HTML5 device, open your browser and in the URL bar, type in your computer's IP address followed by a colon followed by the port 8080. Example:
+
+    192.167.7.9:8080
+
 ## Microsoft Windows
 If you are using MS Windows the following error may occur:
 ```
@@ -350,3 +355,4 @@ This error can be circumvented by setting
     keep_session_in_ram = True
 
 in the configuration file (`C:\Documents and Settings\username\Application Data\cherrymusic\config`).
+
