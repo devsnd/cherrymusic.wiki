@@ -278,7 +278,7 @@ Note that although the CherryMusic service is now run as the user "USER", the se
 
 There is a script to start/stop/restart/update CM in debian, kindly provided by Lord-Simon, see here: 
 
-https://github.com/Lord-Simon/Scripts/blob/master/cherrymusic
+https://github.com/Lord-Simon/cherrymusic-conf/blob/master/cherrymusic
 
 ## Running in a GNU Screen session
 
@@ -355,4 +355,3 @@ This error can be circumvented by setting
     keep_session_in_ram = True
 
 in the configuration file (`C:\Documents and Settings\username\Application Data\cherrymusic\config`).
-
