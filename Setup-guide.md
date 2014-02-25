@@ -46,7 +46,9 @@ The following steps will get you going. For a more permanent setup and further o
 
 2. Run `python cherrymusic --setup --port 8080` in the CherryMusic directory.
 
-3. Go to `http://localhost:8080` for basic configuration and later the web client.
+3. Go to `http://localhost:8080` for basic configuration. To later access from your HTML5 device, open your browser and type your computer's IP address followed by a colon followed by the port 8080. Example:
+
+    `92.167.7.9:8080`
 
 4. From then on, run `python cherrymusic` to start the server.
 
@@ -338,11 +340,6 @@ An active flash blocker can interfere with the web frontend. If you have trouble
 ## CherryMusic does not load on Android Chrome
 
 This might be due to AdBlock Plus being installed in the browser. CM doesn't feature any ads, so the error is on their side.
-
-## To login to CherryMusic from your other devices
-In your HTML5 device, open your browser and in the URL bar, type in your computer's IP address followed by a colon followed by the port 8080. Example:
-
-    192.167.7.9:8080
 
 ## Microsoft Windows
 If you are using MS Windows the following error may occur:
