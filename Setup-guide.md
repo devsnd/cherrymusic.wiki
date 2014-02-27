@@ -46,7 +46,7 @@ The following steps will get you going. For a more permanent setup and further o
 
 2. Run `python cherrymusic --setup --port 8080` in the CherryMusic directory.
 
-3. Go to `http://localhost:8080` for basic configuration. To later access from your HTML5 device, open your browser and type your computer's IP address followed by a colon followed by the port 8080. Example:
+3. Go to `http://localhost:8080` for basic configuration. To later access from your HTML5 device, open your browser and type your computer's IP address followed by a colon followed by the port you configured (8080 if you didn't change it). Example:
 
     `92.167.7.9:8080`
 
