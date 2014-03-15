@@ -141,8 +141,6 @@ _[pyOpenSSL][]_ (in Python 3 it works out of the box)
 
 If possible, you should install those dependencies via your system's package management (on UNIX-like OS).
 
-If you do not want to install _stagger_ on your system, you can simply skip it. On the first start of CherryMusic, it will figure out that _stagger_ is missing and offer you to download a local copy into the CherryMusic directory, keeping your system clean.
-
 
 [lame]: http://lame.sourceforge.net
 [vorbis-tools]: https://www.xiph.org/vorbis
