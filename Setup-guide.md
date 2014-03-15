@@ -125,10 +125,7 @@ If you do not want to install CherryPy on your system, you can also use a local 
 Optional dependencies are:
 
 - Live transcoding:
-_[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_ or _[ffmpeg][]_ (which replaces the abovementioned codecs plus adds WMA decoding)
-
-- ID3-Tag reading:
-_[stagger][]_ (works only with Python 3)
+_[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_ or _[ffmpeg][]_ (which replaces the aforementioned codecs plus adds WMA decoding)
 
 - Automatic resizing of displayed cover art:
 _[imagemagick][]_
@@ -153,7 +150,6 @@ If you do not want to install _stagger_ on your system, you can simply skip it. 
 [faad2]: http://www.audiocoding.com
 [mpg123]: http://sourceforge.net/projects/mpg123
 [ffmpeg]: http://ffmpeg.org
-[stagger]: https://pypi.python.org/pypi/stagger
 [imagemagick]: http://www.imagemagick.org
 [python-unidecode]: https://pypi.python.org/pypi/Unidecode
 [python-gobject]: https://live.gnome.org/PyGObject
