@@ -276,6 +276,15 @@ There is a script to start/stop/restart/update CM in debian, kindly provided by 
 
 https://github.com/Lord-Simon/cherrymusic-conf/blob/master/cherrymusic
 
+## Running at startup using crontab
+
+This is probably the easiest way to have cherrymusic run at startup on a Linux system. From your terminal, type `EDITOR=nano crontab -e`. Use the arrow keys to scroll down to the bottom of the file, and insert a line:
+
+
+    @reboot cd /path/to/your/cherrymusic/installation ; python cherrymusic
+
+Then press CTRL+X, y, then [ENTER] to save the file. The next time you reboot, cherrymusic will start.
+
 ## Running in a GNU Screen session
 
 To keep CherryMusic running after logout, it can be run in a [GNU Screen](https://www.gnu.org/software/screen/) session.
