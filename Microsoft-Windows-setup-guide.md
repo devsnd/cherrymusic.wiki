@@ -21,7 +21,7 @@ The following steps will get you going. For a more permanent setup and further o
     - Type `cmd` and then press `[Enter]`.
     - Navigate to your CherryPy folder:
     - `cd \path\to\cherrypy`
-    - Run `python setup.py` in the CherryPy directory.
+    - Run `python setup.py install` in the CherryPy directory.
 
 
 3. [Download](https://github.com/devsnd/cherrymusic/releases) the latest release of CherryMusic and unzip.
