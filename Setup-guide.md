@@ -336,6 +336,21 @@ To finally enable and start the service, see section [[Systemd service|Setup-gui
 
 # Troubleshooting
 
+## Missing module `wsgiserver2`
+
+If you get an 
+
+    ImportError: No module named wsgiserver2
+
+when starting cherrymusic, you're probably using a broken cherrypy package from pip (versions `3.2.6` and `3.4.0` seem to be affected). Here's a [description of the problem](http://alessiofanelli.com/cherrypy-pip-package-not-working-properly-frustration/). To fix, uninstall cherrypy and reinstall:
+
+    $ pip uninstall cherrypy
+    $ pip install --no-use-wheel cherrypy
+
+Please [let us know](https://github.com/devsnd/cherrymusic/issues/new) if this doesn't work.
+
+
+
 ## Deactivate flash blocker
 
 An active flash blocker can interfere with the web frontend. If you have trouble with things like track selection or playback, try whitelisting the server in your browser's flash blocker/plugin manager.
