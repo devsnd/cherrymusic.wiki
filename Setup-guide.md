@@ -12,7 +12,7 @@ The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [
 
 [GitHub]: https://github.com/devsnd/cherrymusic
 
-[Python]: http://python.org/download/releases
+[Python]: https://python.org/download/releases
 [SQLite]: https://sqlite.org
 
 
@@ -74,9 +74,9 @@ Please see [this excellent blog post](http://fomori.org/blog/?p=687) for a step-
 
 ### Microsoft Windows
 
-You need to [install the Python runtime](http://www.python.org/download/releases/) for CherryMusic to work. We recommend to use the latest version of Python 3.
+You need to [install the Python runtime](https://www.python.org/download/releases/) for CherryMusic to work. We recommend to use the latest version of Python 3.
 
-[Add the Python executable to your ```%PATH%```](http://superuser.com/a/143121/122208) environment variable for easier access in the command line.
+[Add the Python executable to your ```%PATH%```](https://superuser.com/a/143121/122208) environment variable for easier access in the command line.
 
 Open your command line using ```Windows + R``` and entering ```cmd```. Navigate to the folder where you have downloaded and uncompressed CherryMusic using the ```cd``` commmand.
 
@@ -148,8 +148,8 @@ If possible, you should install those dependencies via your system's package man
 [vorbis-tools]: https://www.xiph.org/vorbis
 [flac]: https://www.xiph.org/flac
 [faad2]: http://www.audiocoding.com
-[mpg123]: http://sourceforge.net/projects/mpg123
-[ffmpeg]: http://ffmpeg.org
+[mpg123]: https://sourceforge.net/projects/mpg123
+[ffmpeg]: https://ffmpeg.org
 [imagemagick]: http://www.imagemagick.org
 [python-unidecode]: https://pypi.python.org/pypi/Unidecode
 [python-gobject]: https://live.gnome.org/PyGObject
