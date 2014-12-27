@@ -1,6 +1,6 @@
 [CherryMusic][] is a **music streaming server** based on [CherryPy][] and [jPlayer][]. It can be run remotely or on a single computer and is designed to handle huge music libraries of 3 TB and more; it also works well with small collections. In contrast to [MPD][], [Icecast][] and the like, CherryMusic allows **multiple users** to log in via HTTP/HTTPS using a web browser, browse and search the music database, manage playlists and stream music to the browser. The project is developed here, on [GitHub][].
 
-The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [Python][] is available. To use the web client, any device with a modern browser will do.
+The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [Python][] and [SQLite][] are available. To use the web client, any device with a modern browser will do.
 
 
 [CherryMusic]: http://fomori.org/cherrymusic
@@ -13,6 +13,7 @@ The CherryMusic server runs on **Linux**, **Windows** and **OS X**, as long as [
 [GitHub]: https://github.com/devsnd/cherrymusic
 
 [Python]: http://python.org/download/releases
+[SQLite]: https://sqlite.org
 
 
 ***
@@ -114,7 +115,8 @@ where `CHERRYMUSIC-DIR` is the destination directory for the download.
 ## Required Dependencies
 
 - [Python][] (>= 2.6, >=3.2 preferred),
-- [CherryPy][] (>= 3).
+- [CherryPy][] (>= 3),
+- [SQLite][].
 
 If possible, you should install these via your system's package management (on UNIX-like OS).
 
