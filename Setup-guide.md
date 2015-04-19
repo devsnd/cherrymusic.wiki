@@ -337,6 +337,13 @@ and the permissions should be changed:
 
 To finally enable and start the service, see section [[Systemd service|Setup-guide#Start and enable the systemd service]] above.
 
+## Manually adjust the search parameters of the search algorithm
+
+The search parameters of the search algorithm can be adjusted manually via the file _cherrymusicserver/tweak.py_ within your CherryMusic installation.
+
+**Caution!** Changing this file can potentially break CherryMusic's search function. Only proceed if you know what you are doing. It might also be a good idea to backup the file before editing.
+
+
 # 3rd Party Extensions
 
   - CherryMusic Control - A Playback control plugin for Firefox:
