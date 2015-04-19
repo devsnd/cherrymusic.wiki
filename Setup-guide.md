@@ -74,13 +74,12 @@ Please see [this excellent blog post](http://fomori.org/blog/?p=687) for a step-
 
 ### Ubuntu
 
-You can use the same guide as with debian wheezy. The only difference is the lack of an ffmpeg package, which is needed to support decoding of WMA files. You need to add an external repository to be able to install ffmpeg on ubuntu 14 and lower. But this is probably for x86 and x64 only:
+The Debian Wheezy guide (see above) can be applied. The only difference is the lack of a ffmpeg package, which is needed to support decoding of WMA files. An external repository needs to be added to be able to install ffmpeg on Ubuntu 14 and lower. But this is probably for x86 and x64 only:
 
     add-apt-repository ppa:mc3man/trusty-media
     apt-get update
 
-
-Here's a quick [overview of the security implications](http://askubuntu.com/questions/35629/are-ppas-safe-to-add-to-my-system-and-what-are-some-red-flags-to-watch-out-fo) when using a third-party repository.
+Here is a quick [overview of the security implications](http://askubuntu.com/questions/35629/are-ppas-safe-to-add-to-my-system-and-what-are-some-red-flags-to-watch-out-fo) when using a third-party repository.
 
 ### Microsoft Windows
 
