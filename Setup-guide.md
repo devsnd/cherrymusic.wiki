@@ -305,9 +305,9 @@ To keep CherryMusic running after logout, it can be run in a [GNU Screen](https:
 
 Since CherryMusic only writes the output to the GNU Screen session, there is nothing to control from within the session. It may be more convenient to use a [systemd][] service file (Also see section [[Systemd service|Setup-guide#systemd-service]] above.). However, this may still be useful for debugging.
 
-To run it in a GNU Screen session after boot, the following [systemd][] service file can also be used:
+To run it in a GNU Screen session after boot, the following [systemd][] service file can also be created and used:
 
-**File:** _/usr/lib/systemd/system/cherrymusic@.service_
+**File:** _/etc/systemd/system/cherrymusic@.service_
 ```
 [Unit]
 Description = CherryMusic server
@@ -327,13 +327,13 @@ Restart = always
 WantedBy = multi-user.target
 ```
 
-This file has to be placed into `/usr/lib/systemd/system/`:
+This file has to be placed into `/etc/systemd/system/`:
 
-    $ sudo cp cherrymusic@.service /usr/lib/systemd/system/cherrymusic@.service
+    $ sudo cp cherrymusic@.service /etc/systemd/system/cherrymusic@.service
 
 and the permissions should be changed:
 
-    $ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service
+    $ sudo chmod 644 /etc/systemd/system/cherrymusic@.service
 
 To finally enable and start the service, see section [[Systemd service|Setup-guide#Start and enable the systemd service]] above.
 
