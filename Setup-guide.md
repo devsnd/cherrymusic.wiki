@@ -354,12 +354,12 @@ If you get an
 
     ImportError: No module named wsgiserver2
 
-when starting cherrymusic, you're probably using a broken cherrypy package from pip (versions `3.2.6` and `3.4.0` seem to be affected). Here's a [description of the problem](http://alessiofanelli.com/cherrypy-pip-package-not-working-properly-frustration/). To fix, uninstall cherrypy and reinstall:
+when starting cherrymusic, you are probably using a broken cherrypy package from pip (versions `3.2.6` and `3.4.0` seem to be affected). Here is a [description of the problem](http://alessiofanelli.com/cherrypy-pip-package-not-working-properly-frustration/). To fix, uninstall cherrypy and reinstall:
 
     $ pip uninstall cherrypy
     $ pip install --no-use-wheel cherrypy
 
-Please [let us know](https://github.com/devsnd/cherrymusic/issues/new) if this doesn't work.
+Please [let us know](https://github.com/devsnd/cherrymusic/issues/new) if this does not work.
 
 
 
