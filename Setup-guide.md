@@ -137,7 +137,7 @@ If you do not want to install CherryPy on your system, you can also use a local 
 Optional dependencies are:
 
 - Live transcoding:
-_[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_ or _[ffmpeg][]_ (which replaces the aforementioned codecs plus adds WMA decoding)
+_[lame][]_, _[vorbis-tools][]_, _[flac][]_, _[faad2][]_, _[mpg123][]_, _[opus-tools][]_ or _[ffmpeg][]_ (which replaces the aforementioned codecs plus adds WMA decoding)
 
 - Automatic resizing of displayed cover art:
 _[imagemagick][]_
@@ -159,6 +159,7 @@ If possible, you should install those dependencies via your system's package man
 [flac]: https://www.xiph.org/flac
 [faad2]: http://www.audiocoding.com
 [mpg123]: https://sourceforge.net/projects/mpg123
+[opus-tools]: https://wiki.xiph.org/Opus-tools
 [ffmpeg]: https://ffmpeg.org
 [imagemagick]: http://www.imagemagick.org
 [python-unidecode]: https://pypi.python.org/pypi/Unidecode
