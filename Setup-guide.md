@@ -240,7 +240,7 @@ CherryMusic does not come with a daemon yet, but both CherryMusic _AUR_ packages
 
 **NOTE:** If you are running [Arch Linux][] and installed one of the above mentioned _AUR_ packages, the _systemd service file_ is already in place. All you need to do is enable the service as described at the end of this section. However, it is recommended that you follow the Arch Linux specific instructions as mentioned in section [[OS-specific|Setup-guide#os-specific]].
 
-**File:** _/usr/lib/systemd/system/cherrymusic@.service_
+**File:** _/etc/systemd/system/cherrymusic@.service_ or _/usr/lib/systemd/system/cherrymusic@.service_ (path for systemd units of installed packages)
 
     [Unit]
     Description=CherryMusic server
@@ -259,13 +259,13 @@ CherryMusic does not come with a daemon yet, but both CherryMusic _AUR_ packages
     WantedBy=multi-user.target
 
 
-This file has to be placed into `/usr/lib/systemd/system/`:
+This file has to be placed into `/etc/systemd/system/`:
 
-    $ sudo cp cherrymusic@.service /usr/lib/systemd/system/cherrymusic@.service
+    $ sudo cp cherrymusic@.service /etc/systemd/system/cherrymusic@.service
 
 and the permissions should be changed:
 
-    $ sudo chmod 644 /usr/lib/systemd/system/cherrymusic@.service
+    $ sudo chmod 644 /etc/systemd/system/cherrymusic@.service
 
 If you want CherryMusic to run as a system service and to automatically start on boot, simply do:
 
