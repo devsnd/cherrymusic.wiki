@@ -6,8 +6,8 @@
 
 # Contents
 
-- [[Quickstart|Setup-guide#quickstart]]
-- [[Autostart|Setup-guide#autostart]]
+- [[Quickstart|Microsoft-Windows-setup-guide#quickstart]]
+- [[Autostart|Microsoft-Windows-setup-guide#autostart]]
 
 # Quickstart
 
