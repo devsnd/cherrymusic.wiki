@@ -8,6 +8,7 @@
 
 - [[Quickstart|Microsoft-Windows-setup-guide#quickstart]]
 - [[Autostart|Microsoft-Windows-setup-guide#autostart]]
+- [Full Step-by-step Screenshot Installation Guide](http://www.htpcguides.com/install-cherrymusic-on-windows-for-personal-spotify-server/)
 
 # Quickstart
 
