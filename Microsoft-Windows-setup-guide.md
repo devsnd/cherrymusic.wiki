@@ -7,6 +7,7 @@
 # Contents
 
 - [[Quickstart|Setup-guide#quickstart]]
+- [[Autostart|Setup-guide#autostart]]
 
 # Quickstart
 
@@ -46,3 +47,8 @@ Replace *USERNAME* with your user name.
 
 
 [Python]: http://www.python.org/getit
+
+# Autostart
+
+**Note:** The preferred method to automatically start CherryMusic on boot is via NSSM.
+If VBS is used, it might be necessary to add the `*.py` suffix to the executable, so that Windows recognizes the file type. However, in this case a symlink (with the added `*.py` suffix) to the executable is recommended (instead of renaming), as it will leave the update process with Git intact.
