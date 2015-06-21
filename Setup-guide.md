@@ -380,9 +380,7 @@ This might be due to AdBlock Plus being installed in the browser. CM doesn't fea
 
 If track scrolling is not working in major desktop browsers behind Nginx and playback stops in the middle of the track and start over from the beginning, the Nginx module `ngx_http_proxy_module` has to be configured:
 
-Change the line `proxy_http_version 1.0;` to:
-
-`proxy_http_version 1.1;`
+Change the line `proxy_http_version 1.0;` to `proxy_http_version 1.1;`.
 
 ## Microsoft Windows
 
