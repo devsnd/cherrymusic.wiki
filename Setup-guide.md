@@ -376,7 +376,16 @@ An active flash blocker can interfere with the web frontend. If you have trouble
 
 This might be due to AdBlock Plus being installed in the browser. CM doesn't feature any ads, so the error is on their side.
 
+## Track scrolling not working behind Nginx
+
+If track scrolling is not working in major desktop browsers behind Nginx and playback stops in the middle of the track and start over from the beginning, the Nginx module `ngx_http_proxy_module` has to be configured:
+
+Change the line `proxy_http_version 1.0;` to:
+
+`proxy_http_version 1.1;`
+
 ## Microsoft Windows
+
 If you are using MS Windows the following error may occur:
 ```
 FileNotFoundError: [WinError 2] The system cannot find the file specified: 'C:\\Documents and Settings\\username\\.cherrymusic\
