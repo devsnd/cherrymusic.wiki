@@ -355,7 +355,7 @@ The search parameters of the search algorithm can be adjusted manually via the f
 
 # Troubleshooting
 
-## Missing module `wsgiserver2`
+## Missing module `wsgiserver2` when using pip for installation
 
 If you get an 
 
