@@ -350,7 +350,7 @@ The search parameters of the search algorithm can be adjusted manually via the f
 
     https://addons.mozilla.org/en-US/firefox/addon/cherrymusic-control/
 
-    which is also developed on github: https://github.com/Sets88/cherrymusicctrl
+    which is also developed on GitHub: https://github.com/Sets88/cherrymusicctrl
 
 
 # Troubleshooting
@@ -361,14 +361,12 @@ If you get an
 
     ImportError: No module named wsgiserver2
 
-when starting cherrymusic, you are probably using a broken cherrypy package from pip (versions `3.2.6` and `3.4.0` seem to be affected). Here is a [description of the problem](http://alessiofanelli.com/cherrypy-pip-package-not-working-properly-frustration/). To fix, uninstall cherrypy and reinstall:
+when starting CherryMusic, you are probably using a broken CherryPy package from pip (versions `3.2.6` and `3.4.0` seem to be affected). Here is a [description of the problem](http://alessiofanelli.com/cherrypy-pip-package-not-working-properly-frustration/). To fix this, uninstall CherryPy and reinstall:
 
     $ pip uninstall cherrypy
     $ pip install --no-use-wheel cherrypy
 
 Please [let us know](https://github.com/devsnd/cherrymusic/issues/new) if this does not work.
-
-
 
 ## Deactivate flash blocker
 
