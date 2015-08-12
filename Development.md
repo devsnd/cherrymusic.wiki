@@ -40,10 +40,11 @@ The CherryMusic server code resides in the `cherrymusicserver` package. For an o
 ### Dependencies
 
 To run tests, the following modules are required:
-- [nose] (https://pypi.python.org/pypi/nose/)
-- [mock] (https://pypi.python.org/pypi/mock)
-- [unittest2] (https://pypi.python.org/pypi/unittest2) (Python 2.6)
-- [coverage] (https://pypi.python.org/pypi/coverage) (optional)
+
+- [nose](https://pypi.python.org/pypi/nose/)
+- [mock](https://pypi.python.org/pypi/mock)
+- [unittest2](https://pypi.python.org/pypi/unittest2) (Python 2.6)
+- [coverage](https://pypi.python.org/pypi/coverage) (optional)
 
 ### Running tests
 
@@ -71,11 +72,10 @@ To run tests, the following modules are required:
 
 [![Build Status](https://travis-ci.org/devsnd/cherrymusic.png?branch=devel)](https://travis-ci.org/devsnd/cherrymusic)
 
-[travis-ci][] tests certain branches after commits to github. [`.travis.yml`][] contains the relevant configuration. There are [browser plugins][] to display project build status while browsing github. 
+[travis-ci][] tests certain branches after commits to github. [`.travis.yml`](https://github.com/devsnd/cherrymusic/blob/devel/.travis.yml) contains the relevant configuration. There are [browser plugins][] to display project build status while browsing github. 
 Add `[ci skip]` to the commit message to *skip a CI build* for a commit.
 
 [travis-ci]: http://about.travis-ci.org/docs/
-[`.travis.yml`]: https://github.com/devsnd/cherrymusic/blob/devel/.travis.yml
 [browser plugins]: http://about.travis-ci.org/docs/user/browser-extensions/
 
 
@@ -83,7 +83,7 @@ Add `[ci skip]` to the commit message to *skip a CI build* for a commit.
 
 [![Coverage Status](https://coveralls.io/repos/devsnd/cherrymusic/badge.png?branch=devel)](https://coveralls.io/r/devsnd/cherrymusic?branch=devel)
 
-Our travis builds are tracked and analyzed for test coverage by [coveralls.io][]. Again, [`.travis.yml`][] is relevant.
+Our travis builds are tracked and analyzed for test coverage by [coveralls.io][]. Again, [`.travis.yml`](https://github.com/devsnd/cherrymusic/blob/devel/.travis.yml) is relevant.
 
 [coveralls.io]: https://coveralls.io/r/devsnd/cherrymusic
 
