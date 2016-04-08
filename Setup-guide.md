@@ -343,6 +343,21 @@ The search parameters of the search algorithm can be adjusted manually via the f
 
 **Caution!** Changing this file can potentially break CherryMusic's search function. Only proceed if you know what you are doing. It might also be a good idea to backup the file before editing.
 
+## Bind CherryMusic to ports less than 1024 (without root access)
+
+To bind CherryMusic (or any other application) to a port less than 1024 you normally need root access. However, you should **never run CherryMusic as root!**
+There are several ways around this:
+
+*Use a firewall (iptables or similar) for a port redirect
+*Use authbind
+*Use capabilities (more exactly setcap)
+
+For more information, see these references:
+
+https://serverfault.com/questions/268099/bind-to-ports-less-than-1024-without-root-access
+https://www.debian-administration.org/article/386/Running_network_services_as_a_non-root_user.
+https://stackoverflow.com/questions/413807/is-there-a-way-for-non-root-processes-to-bind-to-privileged-ports-1024-on-l
+
 
 # 3rd Party Extensions
 
