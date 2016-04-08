@@ -348,9 +348,9 @@ The search parameters of the search algorithm can be adjusted manually via the f
 To bind CherryMusic (or any other application) to a port less than 1024 you normally need root access. However, you should **never run CherryMusic as root!**
 There are several ways around this:
 
-*Use a firewall (iptables or similar) for a port redirect
-*Use authbind
-*Use capabilities (more exactly setcap)
+- Use a firewall (iptables or similar) for a port redirect
+- Use authbind
+- Use capabilities (more exactly setcap)
 
 For more information, see these references:
 
