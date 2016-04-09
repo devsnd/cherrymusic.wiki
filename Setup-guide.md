@@ -284,18 +284,18 @@ Note that although the CherryMusic service is now run as the user "USER", the se
 
 ## Running as Debian Daemon
 
-There is a script to start/stop/restart/update CM in debian, kindly provided by Lord-Simon, see here: 
+There is a script to start/stop/restart/update CherryMusic in Debian, kindly provided by Lord-Simon, see here: 
 
 https://github.com/Lord-Simon/cherrymusic-conf/blob/master/cherrymusic
 
 ## Running at startup using crontab
 
-This is probably the easiest way to have cherrymusic run at startup on a Linux system. From your terminal, type `EDITOR=nano crontab -e`. Use the arrow keys to scroll down to the bottom of the file, and insert a line:
+This is probably the easiest way to have CherryMusic run at startup on a Linux system. From your terminal, type `EDITOR=nano crontab -e`. Use the arrow keys to scroll down to the bottom of the file, and insert a line:
 
 
     @reboot cd /path/to/your/cherrymusic/installation ; python cherrymusic
 
-Then press CTRL+X, y, then [ENTER] to save the file. The next time you reboot, cherrymusic will start.
+Then press CTRL+X, y, then [ENTER] to save the file. The next time you reboot, CherryMusic will start.
 
 ## Running in a GNU Screen session
 
@@ -348,9 +348,9 @@ The search parameters of the search algorithm can be adjusted manually via the f
 To bind CherryMusic (or any other application) to a port less than 1024 you normally need root access. However, you should **never run CherryMusic as root!**
 There are several ways around this:
 
-- Use a firewall (iptables or similar) for a port redirect
-- Use authbind
-- Use capabilities (more exactly setcap)
+- Use a firewall ([iptables](http://www.netfilter.org/projects/iptables/index.html) or similar) for a port redirect
+- Use [authbind](https://en.wikipedia.org/wiki/Authbind)
+- Use [capabilities](http://linux.die.net/man/7/capabilities) (more exactly [setcap](http://linux.die.net/man/8/setcap))
 
 For more information, see these references:
 
