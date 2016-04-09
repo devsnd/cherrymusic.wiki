@@ -355,7 +355,7 @@ There are several ways around this:
 For more information, see these references:
 
 https://serverfault.com/questions/268099/bind-to-ports-less-than-1024-without-root-access
-https://www.debian-administration.org/article/386/Running_network_services_as_a_non-root_user.
+https://www.debian-administration.org/article/386/Running_network_services_as_a_non-root_user
 https://stackoverflow.com/questions/413807/is-there-a-way-for-non-root-processes-to-bind-to-privileged-ports-1024-on-l
 
 
