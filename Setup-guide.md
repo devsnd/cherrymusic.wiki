@@ -81,6 +81,10 @@ The Debian Wheezy guide (see above) can be applied. The only difference is the l
 
 Here is a quick [overview of the security implications](http://askubuntu.com/questions/35629/are-ppas-safe-to-add-to-my-system-and-what-are-some-red-flags-to-watch-out-fo) when using a third-party repository.
 
+### Slackware
+
+You can install CherryMusic using this [SlackBuild](https://slackbuilds.org/repository/14.2/network/CherryMusic/)
+
 ### Microsoft Windows
 
 You need to [install the Python runtime](https://www.python.org/download/releases/) for CherryMusic to work. We recommend to use the latest version of Python 3.
