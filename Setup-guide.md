@@ -207,6 +207,11 @@ port = 8080
 [...]
 ```
 
+**command line override:** Additionally, you can override the configuration on the command line using the `--conf` parameter. Each parameter is named by the section and the config key separated by a dot `<section>.<key>` e.g:
+```
+$ cherrymusic --conf media.basedir=/path/to/music
+```
+
 Open the address "localhost:8080" in your browser (e.g. with [Firefox][]) to create an admin account:
 
     $ firefox localhost:8080
